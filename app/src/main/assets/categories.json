@@ -1,0 +1,146 @@
+[
+ {
+  "category_id": "histoire",
+  "title": "Tantara sy Fanjakana Malagasy",
+  "file": "questions_histoire.json",
+  "question_count": 49,
+  "subcategories": [
+   "fahaleovantena",
+   "fanjakana",
+   "fanjanahantany",
+   "fiandohana",
+   "filoham-pirenena",
+   "mpanjaka",
+   "olo-malaza",
+   "repoblika",
+   "tolom-panafahana"
+  ]
+ },
+ {
+  "category_id": "ankamatatra",
+  "title": "Ankamantatra sy Lalao Tsaina",
+  "file": "questions_ankamatatra.json",
+  "question_count": 20,
+  "subcategories": [
+   "nentim-paharazana"
+  ]
+ },
+ {
+  "category_id": "mozika",
+  "title": "Mozika sy Mpanakanto",
+  "file": "questions_mozika.json",
+  "question_count": 30,
+  "subcategories": [
+   "gadona",
+   "mpamoron-kira",
+   "mpihira",
+   "mpitendry",
+   "tantara",
+   "tarika",
+   "zavamaneno"
+  ]
+ },
+ {
+  "category_id": "ohabolana",
+  "title": "Ohabolana sy Hainteny",
+  "file": "questions_ohabolana.json",
+  "question_count": 17,
+  "subcategories": [
+   "famenoana ohabolana"
+  ]
+ },
+ {
+  "category_id": "geographie",
+  "title": "Jeografia sy Faritra",
+  "file": "questions_geographie.json",
+  "question_count": 43,
+  "subcategories": [
+   "faritra",
+   "fitaterana",
+   "jeografia voajanahary",
+   "mponina",
+   "nosy manodidina",
+   "renirano sy farihy",
+   "renivohi-paritra",
+   "tanàna",
+   "tendrombohitra",
+   "toekarena"
+  ]
+ },
+ {
+  "category_id": "nature",
+  "title": "Biby sy Zavamaniry",
+  "file": "questions_nature.json",
+  "question_count": 30,
+  "subcategories": [
+   "baobab",
+   "biby",
+   "biby efa lany tamingana",
+   "fiarovana",
+   "tontolo iainana",
+   "vakoka",
+   "valan-javaboary",
+   "varika",
+   "zavamaniry"
+  ]
+ },
+ {
+  "category_id": "culture",
+  "title": "Kolontsaina sy Fomba amam-panao",
+  "file": "questions_culture.json",
+  "question_count": 21,
+  "subcategories": [
+   "asa tanana",
+   "dihy",
+   "fady",
+   "famadihana",
+   "fialamboly",
+   "fiaraha-monina",
+   "finoana",
+   "fitafiana",
+   "fitsarana nentim-paharazana",
+   "fombam-pivavahana",
+   "hira gasy",
+   "kabary",
+   "lalao sy hira",
+   "razana",
+   "soratra",
+   "trano nentim-paharazana"
+  ]
+ },
+ {
+  "category_id": "sport",
+  "title": "Fanatanjahantena sy Fialamboly",
+  "file": "questions_sport.json",
+  "question_count": 9,
+  "subcategories": [
+   "Barea",
+   "lalao nentim-paharazana"
+  ]
+ },
+ {
+  "category_id": "sakafo",
+  "title": "Sakafo sy Fiainana andavanandro",
+  "file": "questions_sakafo.json",
+  "question_count": 8,
+  "subcategories": [
+   "hanin-kotrana",
+   "laoka",
+   "sakafo fototra",
+   "zava-pisotro"
+  ]
+ },
+ {
+  "category_id": "science",
+  "title": "Siansa sy Fahalalana Ankapobeny",
+  "file": "questions_science.json",
+  "question_count": 9,
+  "subcategories": [
+   "angovo",
+   "fahasalamana",
+   "jeolojia",
+   "toekarena",
+   "toetrandro"
+  ]
+ }
+]

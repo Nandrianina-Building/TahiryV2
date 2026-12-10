@@ -1,0 +1,222 @@
+[
+ {
+  "id": "FAN-0001",
+  "category_id": "sport",
+  "subcategory": "Barea",
+  "question": "Inona no anaram-bositra iantsoana ny ekipam-pirenena malagasy amin'ny baolina kitra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fosa",
+   "Voromahery",
+   "Varika",
+   "Barea"
+  ],
+  "correct_answer": "Barea",
+  "explanation": "Avy amin'ny omby barea no niavian'ny anarana.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar national football team",
+  "source_url": "https://EN.wikipedia.com/wiki/Madagascar_national_football_team",
+  "verification_status": "Verified",
+  "tags": [
+   "Barea"
+  ]
+ },
+ {
+  "id": "FAN-0002",
+  "category_id": "sport",
+  "subcategory": "Barea",
+  "question": "Tamin'ny CAN voalohany nandraisan'ny Barea anjara tamin'ny 2019, dingana inona no tratrany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Dingana voalohany (vondrona)",
+   "Lalao famaranana",
+   "Ampahefa-dalana",
+   "Manasa-dalana"
+  ],
+  "correct_answer": "Ampahefa-dalana",
+  "explanation": "Tonga hatrany amin'ny ampahefa-dalana ny Barea tany Ejipta.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar national football team",
+  "source_url": "https://EN.wikipedia.com/wiki/Madagascar_national_football_team",
+  "verification_status": "Verified",
+  "tags": [
+   "CAN 2019"
+  ]
+ },
+ {
+  "id": "FAN-0003",
+  "category_id": "sport",
+  "subcategory": "Barea",
+  "question": "Laharana fahafiry ny Barea tamin'ny CHAN 2022?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fahefatra",
+   "Faharoa",
+   "Fahatelo",
+   "Voalohany"
+  ],
+  "correct_answer": "Fahatelo",
+  "explanation": "Nahazo medaly alimo izy ireo tamin'ny fandraisany anjara voalohany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar national football team",
+  "source_url": "https://EN.wikipedia.com/wiki/Madagascar_national_football_team",
+  "verification_status": "Verified",
+  "tags": [
+   "CHAN 2022"
+  ]
+ },
+ {
+  "id": "FAN-0004",
+  "category_id": "sport",
+  "subcategory": "Barea",
+  "question": "Firenena inona no nandresy ny Barea 3-2 tamin'ny famaranana CHAN 2024, natao tamin'ny Aogositra 2025?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Kenya",
+   "Maraoka",
+   "Senegaly",
+   "Sodana"
+  ],
+  "correct_answer": "Maraoka",
+  "explanation": "Medaly volafotsy no azon'ny Barea.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "CAF: Morocco's third CHAN title",
+  "source_url": "https://www.cafonline.com/caf-african-nations-championship/news/lamlaoui-brace-seals-morocco-s-historic-third-totalenergies-chan-triumph/",
+  "verification_status": "Verified",
+  "tags": [
+   "CHAN 2024"
+  ]
+ },
+ {
+  "id": "FAN-0005",
+  "category_id": "sport",
+  "subcategory": "Barea",
+  "question": "Iza no mpanazatra nitarika ny Barea hatrany amin'ny famaranana CHAN 2024?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Romuald Rakotondrabe (Rôrô)",
+   "Éric Rabesandratana",
+   "Franck Rajaonarisamba",
+   "Nicolas Dupuis"
+  ],
+  "correct_answer": "Romuald Rakotondrabe (Rôrô)",
+  "explanation": "Rôrô no mpanazatra tamin'io fifaninanana io.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "AllAfrica: Coach Rakotondrabe",
+  "source_url": "https://allafrica.com/stories/202508270536.html",
+  "verification_status": "Verified",
+  "tags": [
+   "CHAN 2024",
+   "mpanazatra"
+  ]
+ },
+ {
+  "id": "FAN-0006",
+  "category_id": "sport",
+  "subcategory": "lalao nentim-paharazana",
+  "question": "Inona no tolona nentim-paharazana ampiasana ny vatana manontolo, malaza any amin'ny morontsiraka?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fanorona",
+   "Tantara vato",
+   "Katra",
+   "Moraingy"
+  ],
+  "correct_answer": "Moraingy",
+  "explanation": "Ny moraingy dia ady totohondry sy tolona nentim-paharazana, arahin-kira avy amin'ny mpijery vehivavy.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "moraingy"
+  ]
+ },
+ {
+  "id": "FAN-0007",
+  "category_id": "sport",
+  "subcategory": "Barea",
+  "question": "Iza no nampiditra baolina voalohany ho an'ny Barea tamin'ny famaranana CHAN 2024?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Toky Rakotondraibe",
+   "Mamisoa Rakotoson",
+   "Michel Ramandimbisoa",
+   "Félicité Manohantsoa"
+  ],
+  "correct_answer": "Félicité Manohantsoa",
+  "explanation": "Minitra faha-9 no nampidirany azy.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "CAF: Morocco's third CHAN title",
+  "source_url": "https://www.cafonline.com/caf-african-nations-championship/news/lamlaoui-brace-seals-morocco-s-historic-third-totalenergies-chan-triumph/",
+  "verification_status": "Verified",
+  "tags": [
+   "Barea",
+   "Félicité Manohantsoa"
+  ]
+ },
+ {
+  "id": "FAN-0008",
+  "category_id": "sport",
+  "subcategory": "Barea",
+  "question": "Firenena inona no resin'ny Barea tamin'ny manasa-dalana CHAN 2024?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Senegaly",
+   "Maraoka",
+   "Sodana",
+   "Ejipta"
+  ],
+  "correct_answer": "Sodana",
+  "explanation": "1-0 no naharesena azy taorian'ny fanampim-potoana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "CAF: Morocco's third CHAN title",
+  "source_url": "https://www.cafonline.com/caf-african-nations-championship/news/lamlaoui-brace-seals-morocco-s-historic-third-totalenergies-chan-triumph/",
+  "verification_status": "Verified",
+  "tags": [
+   "Barea",
+   "Sodana"
+  ]
+ },
+ {
+  "id": "FAN-0009",
+  "category_id": "sport",
+  "subcategory": "Barea",
+  "question": "Iza no nampiditra ny baolina nampandresy tamin'io manasa-dalana io?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Anicet Abel",
+   "Toky Rakotondraibe",
+   "Félicité Manohantsoa",
+   "Michel Ramandimbisoa"
+  ],
+  "correct_answer": "Toky Rakotondraibe",
+  "explanation": "Mpilalao mpisolo toerana izy.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "CAF: Morocco's third CHAN title",
+  "source_url": "https://www.cafonline.com/caf-african-nations-championship/news/lamlaoui-brace-seals-morocco-s-historic-third-totalenergies-chan-triumph/",
+  "verification_status": "Verified",
+  "tags": [
+   "Barea",
+   "Toky Rakotondraibe"
+  ]
+ }
+]

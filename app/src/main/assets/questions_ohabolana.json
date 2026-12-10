@@ -1,0 +1,504 @@
+[
+ {
+  "id": "OHA-0001",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Ny olombelona toy ny amalona an-drano ka ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "tsy mba matory",
+   "lava aina",
+   "be siasia",
+   "mora trandrahina"
+  ],
+  "correct_answer": "be siasia",
+  "explanation": "Toy ny amalona mivezivezy, ny olona koa dia mety hirenireny sy hivily. Hevitra naroso, mila hamarinina amin'ny manam-pahaizana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "ohabolana"
+  ],
+  "traditional_answer": "be siasia",
+  "interpretation": "Toy ny amalona mivezivezy, ny olona koa dia mety hirenireny sy hivily.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0002",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Ny olombelona toy ny omby: indray mandry fa ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "tsy indray misakafo",
+   "tsy indray mody",
+   "tsy indray mifoha",
+   "tsy indray miasa"
+  ],
+  "correct_answer": "tsy indray mifoha",
+  "explanation": "Samy manana ny fotoanany ny olona tsirairay, na dia indray matory aza. Hevitra naroso, mila hamarinina amin'ny manam-pahaizana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "ohabolana"
+  ],
+  "traditional_answer": "tsy indray mifoha",
+  "interpretation": "Samy manana ny fotoanany ny olona tsirairay, na dia indray matory aza.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0003",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Ny olombelona toy ny tsingala sy ny dinta ka ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "tsy mahay milomano",
+   "saro-mifanaikitra",
+   "samy tia lalina",
+   "mora misaraka"
+  ],
+  "correct_answer": "saro-mifanaikitra",
+  "explanation": "Sarotra ny mampifandray lalina ny olona sasany. Hevitra naroso, mila hamarinina amin'ny manam-pahaizana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "ohabolana"
+  ],
+  "traditional_answer": "saro-mifanaikitra",
+  "interpretation": "Sarotra ny mampifandray lalina ny olona sasany.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0004",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Aza tomany homana toy ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "ny akohokely",
+   "ny zanak'omby",
+   "ny zazakely",
+   "ny amboa kely"
+  ],
+  "correct_answer": "ny akohokely",
+  "explanation": "Anatra tsy hitaraina eo am-pisakafoana izay efa manana. Hevitra naroso, mila hamarinina amin'ny manam-pahaizana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "ohabolana"
+  ],
+  "traditional_answer": "ny akohokely",
+  "interpretation": "Anatra tsy hitaraina eo am-pisakafoana izay efa manana.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0005",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Aza manao lainga marivo tototra, ka hehezin'ny ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "amboa mpiandry trano",
+   "vorona an'ala",
+   "omby tsy manan-tandroka",
+   "akoho tokan'anaka"
+  ],
+  "correct_answer": "akoho tokan'anaka",
+  "explanation": "Ny lainga mora fantarina dia mahatonga henatra. Hevitra naroso, mila hamarinina amin'ny manam-pahaizana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "ohabolana"
+  ],
+  "traditional_answer": "akoho tokan'anaka",
+  "interpretation": "Ny lainga mora fantarina dia mahatonga henatra.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0006",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Totozy sy voalavo: iray volo fa ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "tsy iray trano",
+   "tsy iray habe",
+   "tsy iray sakafo",
+   "tsy iray raharaha"
+  ],
+  "correct_answer": "tsy iray raharaha",
+  "explanation": "Na mitovy endrika aza dia samy manana ny azy. Hevitra naroso, mila hamarinina amin'ny manam-pahaizana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "ohabolana"
+  ],
+  "traditional_answer": "tsy iray raharaha",
+  "interpretation": "Na mitovy endrika aza dia samy manana ny azy.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0007",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Papango amam-borona: iray toerana fa ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "samy tsy manan-trano",
+   "samy mitovy feo",
+   "samy hafa faniry",
+   "samy matahotra"
+  ],
+  "correct_answer": "samy hafa faniry",
+  "explanation": "Mety hiara-monina nefa tsy mitovy irina. Hevitra naroso, mila hamarinina amin'ny manam-pahaizana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "ohabolana"
+  ],
+  "traditional_answer": "samy hafa faniry",
+  "interpretation": "Mety hiara-monina nefa tsy mitovy irina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0008",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Tsiboboka sy toho: rano no iraisana fa ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "ny lalana mifanena",
+   "ny tarehy samy hafa",
+   "ny haniny tsy mitovy",
+   "ny fo iray ihany"
+  ],
+  "correct_answer": "ny tarehy samy hafa",
+  "explanation": "Ny fiaraha-monina tsy midika ho fitoviana. Hevitra naroso, mila hamarinina amin'ny manam-pahaizana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "ohabolana"
+  ],
+  "traditional_answer": "ny tarehy samy hafa",
+  "interpretation": "Ny fiaraha-monina tsy midika ho fitoviana.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0009",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Ny olona marina toy ny ombilahy ampandronjinana: tsy folaka anio, ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "tsy reraka rahampitso",
+   "tsy very intsony",
+   "tsy miverina mihitsy",
+   "tsy maty mandrakizay"
+  ],
+  "correct_answer": "tsy maty mandrakizay",
+  "explanation": "Maharitra ny fahamarinana. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "tsy maty mandrakizay"
+  ],
+  "traditional_answer": "tsy maty mandrakizay",
+  "interpretation": "Maharitra ny fahamarinana. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0010",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Akoholahy manakohokoho vavy: tsy hanin-kahavoky fa ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "teny tsy misy fotony",
+   "resaka mandany andro",
+   "volan-kifanajana",
+   "ady tsy ahitana"
+  ],
+  "correct_answer": "volan-kifanajana",
+  "explanation": "Manan-danja ny teny fanajana. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "volan-kifanajana"
+  ],
+  "traditional_answer": "volan-kifanajana",
+  "interpretation": "Manan-danja ny teny fanajana. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0011",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Lambo soso-nify ka ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "vao nianarana",
+   "nentim-paharazana",
+   "very fanahy",
+   "tsy misy toa azy"
+  ],
+  "correct_answer": "nentim-paharazana",
+  "explanation": "Toetra efa lovaina. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "nentim-paharazana"
+  ],
+  "traditional_answer": "nentim-paharazana",
+  "interpretation": "Toetra efa lovaina. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0012",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Volan-kankafotra ka ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "ny feo omaly tsy miova",
+   "tsy re raha tsy alina",
+   "samy manana ny azy",
+   "ny hira maraina ihany"
+  ],
+  "correct_answer": "ny feo omaly tsy miova",
+  "explanation": "Olona mamerimberina teny. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "ny feo omaly tsy miova"
+  ],
+  "traditional_answer": "ny feo omaly tsy miova",
+  "interpretation": "Olona mamerimberina teny. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0013",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Akanjon-goaika ka ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "vita fony kely",
+   "lava noho ny tompony",
+   "tsy mba sasana",
+   "rovitra alohan'ny fetra"
+  ],
+  "correct_answer": "vita fony kely",
+  "explanation": "Toetra efa hatramin'ny fahazazana. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "vita fony kely"
+  ],
+  "traditional_answer": "vita fony kely",
+  "interpretation": "Toetra efa hatramin'ny fahazazana. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0014",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Marain-tsy lasan-davitra hoatra ny ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "voromahery",
+   "trandraka",
+   "omby",
+   "akoho"
+  ],
+  "correct_answer": "akoho",
+  "explanation": "Mifoha maraina nefa tsy lasa lavitra. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "akoho"
+  ],
+  "traditional_answer": "akoho",
+  "interpretation": "Mifoha maraina nefa tsy lasa lavitra. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0015",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Tsy misy mahay mandeha toy ny akoho, fa raha mandeha amin'ny sahafa ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "mihira",
+   "faingana",
+   "solafaka",
+   "matory"
+  ],
+  "correct_answer": "solafaka",
+  "explanation": "Na ny mahay aza dia mety diso amin'ny toerana tsy zatra. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "solafaka"
+  ],
+  "traditional_answer": "solafaka",
+  "interpretation": "Na ny mahay aza dia mety diso amin'ny toerana tsy zatra. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0016",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Mamba sy voay no miady: tsy salaka ho tapaka, ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "tsy vary ho simba",
+   "tsy lamba ho rovitra",
+   "tsy omby ho lasa",
+   "tsy trano ho rava"
+  ],
+  "correct_answer": "tsy lamba ho rovitra",
+  "explanation": "Tsy misy ahiahy ho an'izay tsy voakasika. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "tsy lamba ho rovitra"
+  ],
+  "traditional_answer": "tsy lamba ho rovitra",
+  "interpretation": "Tsy misy ahiahy ho an'izay tsy voakasika. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ },
+ {
+  "id": "OHA-0017",
+  "category_id": "ohabolana",
+  "subcategory": "famenoana ohabolana",
+  "question": "Fenoy: «Tranon-takatra nidiram-borondolo ka ...»",
+  "question_type": "multiple_choice",
+  "options": [
+   "mifandroaka ny tompony",
+   "simban'olon-dratsy ny olon-tsy vanona",
+   "lasa trano soa ny trano ratsy",
+   "mitombo ny fianakaviana"
+  ],
+  "correct_answer": "simban'olon-dratsy ny olon-tsy vanona",
+  "explanation": "Ny namana ratsy mahasimba. Hevitra naroso, mila hamarinina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "L'Express de Madagascar: Ohabolana",
+  "source_url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "verification_status": "Verified",
+  "tags": [
+   "famenoana ohabolana",
+   "simban'olon-dratsy ny olon-tsy vanona"
+  ],
+  "traditional_answer": "simban'olon-dratsy ny olon-tsy vanona",
+  "interpretation": "Ny namana ratsy mahasimba. Hevitra naroso, mila hamarinina.",
+  "regional_origin": null,
+  "alternative_answers": [],
+  "interpretation_status": "Needs_review"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "id": "SAK-0001",
+  "category_id": "sakafo",
+  "subcategory": "laoka",
+  "question": "Inona no ravina totoina hanaovana ravitoto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ravin-tsaonjo",
+   "Ravim-boatavo",
+   "Anamamy",
+   "Ravin-mangahazo"
+  ],
+  "correct_answer": "Ravin-mangahazo",
+  "explanation": "Ny ravitoto dia ravin-mangahazo voatoto, matetika andrahoina miaraka amin'ny hena.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Alimentarium: The delights of Madagascan cuisine",
+  "source_url": "https://www.alimentarium.org/en/story/delights-madagascan-cuisine",
+  "verification_status": "Verified",
+  "tags": [
+   "ravitoto"
+  ]
+ },
+ {
+  "id": "SAK-0002",
+  "category_id": "sakafo",
+  "subcategory": "laoka",
+  "question": "Inona no laoka malaza misy hena sy anana maro ary be rony?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Mofo gasy",
+   "Koba",
+   "Romazava",
+   "Masikita"
+  ],
+  "correct_answer": "Romazava",
+  "explanation": "Anisan'ny laoka mampiavaka an'i Madagasikara ny romazava.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Alimentarium: The delights of Madagascan cuisine",
+  "source_url": "https://www.alimentarium.org/en/story/delights-madagascan-cuisine",
+  "verification_status": "Verified",
+  "tags": [
+   "romazava"
+  ]
+ },
+ {
+  "id": "SAK-0003",
+  "category_id": "sakafo",
+  "subcategory": "zava-pisotro",
+  "question": "Inona no zava-pisotro azo amin'ny fandrahoana rano ao amin'ny vilany nisy vary nirehitra kely?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Betsabetsa",
+   "Ranon'ampango",
+   "Ronono mandry",
+   "Ranom-boankazo"
+  ],
+  "correct_answer": "Ranon'ampango",
+  "explanation": "Ny ranon'ampango dia vita avy amin'ny ampangom-bary.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Chef's Pencil: Most popular foods in Madagascar",
+  "source_url": "https://www.chefspencil.com/most-popular-foods-in-madagascar/",
+  "verification_status": "Verified",
+  "tags": [
+   "ranon'ampango"
+  ]
+ },
+ {
+  "id": "SAK-0004",
+  "category_id": "sakafo",
+  "subcategory": "hanin-kotrana",
+  "question": "Inona ireo akora fototra amin'ny koba nentim-paharazana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Voanjo, koban-bary ary akondro, fonosina ravin'akondro",
+   "Mangahazo sy voanio, atao ao anaty volotsangana",
+   "Ovy sy ronono, atao anaty lafaoro",
+   "Katsaka sy tsaramaso, fonosina raofia"
+  ],
+  "correct_answer": "Voanjo, koban-bary ary akondro, fonosina ravin'akondro",
+  "explanation": "Andrahoina ao anaty ravin'akondro ny koba.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "SecretFlying: Madagascar Food Guide",
+  "source_url": "https://www.secretflying.com/guides/madagascar/food/",
+  "verification_status": "Verified",
+  "tags": [
+   "koba"
+  ]
+ },
+ {
+  "id": "SAK-0005",
+  "category_id": "sakafo",
+  "subcategory": "hanin-kotrana",
+  "question": "Inona no koba fototra anaovana mofo gasy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Koban-bary",
+   "Lafarinina voanjo",
+   "Koban-katsaka",
+   "Koban-tsoja"
+  ],
+  "correct_answer": "Koban-bary",
+  "explanation": "Mofo kely mamimamy vita amin'ny koban-bary ny mofo gasy, matetika hanina maraina.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "SecretFlying: Madagascar Food Guide",
+  "source_url": "https://www.secretflying.com/guides/madagascar/food/",
+  "verification_status": "Verified",
+  "tags": [
+   "mofo gasy"
+  ]
+ },
+ {
+  "id": "SAK-0006",
+  "category_id": "sakafo",
+  "subcategory": "laoka",
+  "question": "Inona no hena atsatoka amin'ny hazo ka atono, amidy eny an-dalana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Masikita",
+   "Lasary",
+   "Sambosa",
+   "Koba"
+  ],
+  "correct_answer": "Masikita",
+  "explanation": "Sakafo malaza eny an-dalana ny masikita.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Alimentarium: The delights of Madagascan cuisine",
+  "source_url": "https://www.alimentarium.org/en/story/delights-madagascan-cuisine",
+  "verification_status": "Verified",
+  "tags": [
+   "laoka",
+   "Masikita"
+  ]
+ },
+ {
+  "id": "SAK-0007",
+  "category_id": "sakafo",
+  "subcategory": "hanin-kotrana",
+  "question": "Inona no mofo mifono hena sy legioma ka endasina, miendrika telozoro?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Sambosa",
+   "Mokary",
+   "Mofo gasy",
+   "Koba"
+  ],
+  "correct_answer": "Sambosa",
+  "explanation": "Hanin-kotrana malaza ny sambosa.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Alimentarium: The delights of Madagascan cuisine",
+  "source_url": "https://www.alimentarium.org/en/story/delights-madagascan-cuisine",
+  "verification_status": "Verified",
+  "tags": [
+   "hanin-kotrana",
+   "Sambosa"
+  ]
+ },
+ {
+  "id": "SAK-0008",
+  "category_id": "sakafo",
+  "subcategory": "sakafo fototra",
+  "question": "Inona no sakafo fototry ny Malagasy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ovy",
+   "Mofo dipaina",
+   "Katsaka",
+   "Vary"
+  ],
+  "correct_answer": "Vary",
+  "explanation": "Miaraka amin'ny laoka ny vary.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Alimentarium: The delights of Madagascan cuisine",
+  "source_url": "https://www.alimentarium.org/en/story/delights-madagascan-cuisine",
+  "verification_status": "Verified",
+  "tags": [
+   "sakafo fototra",
+   "Vary"
+  ]
+ }
+]

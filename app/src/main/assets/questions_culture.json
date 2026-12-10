@@ -1,0 +1,522 @@
+[
+ {
+  "id": "KOL-0001",
+  "category_id": "culture",
+  "subcategory": "famadihana",
+  "question": "Inona no atao amin'ny razana mandritra ny famadihana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fonosina lamba vaovao",
+   "Ampiarahina amin'ny tany vaovao tsy misy fasana",
+   "Dorana",
+   "Afindra any an-dranomasina"
+  ],
+  "correct_answer": "Fonosina lamba vaovao",
+  "explanation": "Esorina ao am-pasana ny razana, fonosina lamba vaovao, ary averina. Fanao indrindra any amin'ny afovoan-tany izany.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": "Afovoan-tany",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "famadihana",
+   "razana"
+  ]
+ },
+ {
+  "id": "KOL-0002",
+  "category_id": "culture",
+  "subcategory": "fady",
+  "question": "Inona no teny entina ilazana ny zavatra voarara araka ny fomba sy ny finoana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Joro",
+   "Tsodrano",
+   "Santatra",
+   "Fady"
+  ],
+  "correct_answer": "Fady",
+  "explanation": "Ny fady dia fandrarana hajaina; tsy mitovy izany arakaraka ny toerana sy ny fianakaviana.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fady"
+  ]
+ },
+ {
+  "id": "KOL-0003",
+  "category_id": "culture",
+  "subcategory": "finoana",
+  "question": "Inona no anarana iantsoana ny Andriamanitra Mpahary amin'ny finoana nentim-paharazana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tromba",
+   "Ombiasy",
+   "Vazimba",
+   "Zanahary"
+  ],
+  "correct_answer": "Zanahary",
+  "explanation": "Zanahary na Andriamanitra no iantsoana ny Mpahary.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Zanahary"
+  ]
+ },
+ {
+  "id": "KOL-0004",
+  "category_id": "culture",
+  "subcategory": "asa tanana",
+  "question": "Vondrom-piarahamonina inona no malaza amin'ny asa sokitra hazo ary voasoratra ao amin'ny vakoka UNESCO?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Vezo",
+   "Antandroy",
+   "Zafimaniry",
+   "Sihanaka"
+  ],
+  "correct_answer": "Zafimaniry",
+  "explanation": "Voasoratra ao amin'ny vakoka tsy azo tsapain-tanana ny fahaiza-manao amin'ny hazo ananan'ny Zafimaniry.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "UNESCO ICH: Woodcrafting knowledge of the Zafimaniry",
+  "source_url": "https://ich.unesco.org/en/RL/00080",
+  "verification_status": "Verified",
+  "tags": [
+   "Zafimaniry",
+   "UNESCO"
+  ]
+ },
+ {
+  "id": "KOL-0005",
+  "category_id": "culture",
+  "subcategory": "kabary",
+  "question": "Tamin'ny taona inona no voasoratra ao amin'ny vakoka UNESCO ny kabary malagasy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "2025",
+   "2021",
+   "2008",
+   "2015"
+  ],
+  "correct_answer": "2021",
+  "explanation": "Ny kabary, zavakanto fandaharan-teny, dia voasoratra tamin'ny 2021.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "UNESCO ICH: Madagascar",
+  "source_url": "https://ich.unesco.org/en-state/madagascar-MG?lg=en&pg=00436",
+  "verification_status": "Verified",
+  "tags": [
+   "kabary",
+   "UNESCO"
+  ]
+ },
+ {
+  "id": "KOL-0006",
+  "category_id": "culture",
+  "subcategory": "hira gasy",
+  "question": "Inona avy no mandrafitra indrindra ny seho hira gasy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Hira, dihy ary kabary",
+   "Lalao baolina sy tolona",
+   "Sary mihetsika sy tantara an-tsoratra",
+   "Fanaovana sary hosodoko"
+  ],
+  "correct_answer": "Hira, dihy ary kabary",
+  "explanation": "Ny hira gasy dia seho mampiray mozika, dihy ary kabary.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": "Afovoan-tany",
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "hira gasy"
+  ]
+ },
+ {
+  "id": "KOL-0007",
+  "category_id": "culture",
+  "subcategory": "dihy",
+  "question": "Inona no dihy mifanindran-dalana avy amin'ny «quadrille», matetika sokafana amin'ny fety?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Afindrafindrao",
+   "Rija",
+   "Kilalaky",
+   "Salegy"
+  ],
+  "correct_answer": "Afindrafindrao",
+  "explanation": "Avy tao amin'ny lapa tamin'ny taonjato faha-19 ny Afindrafindrao.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "afindrafindrao"
+  ]
+ },
+ {
+  "id": "KOL-0008",
+  "category_id": "culture",
+  "subcategory": "lalao sy hira",
+  "question": "Inona no anaran'ny hira mitantara nentim-paharazana ataon'ny Betsileo, tendrena amin'ny jejy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Zafindraony",
+   "Tsapiky",
+   "Salegy",
+   "Rija"
+  ],
+  "correct_answer": "Rija",
+  "explanation": "Ny rija dia fomba fitantarana tantara am-bava amin'ny alalan'ny hira.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": "Matsiatra Ambony",
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "rija",
+   "Betsileo"
+  ]
+ },
+ {
+  "id": "KOL-0009",
+  "category_id": "culture",
+  "subcategory": "soratra",
+  "question": "Inona no anaran'ny soratra malagasy nampiasa abidy arabo?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Hieroglyphe",
+   "Tifinagh",
+   "Sorabe",
+   "Sanskrit"
+  ],
+  "correct_answer": "Sorabe",
+  "explanation": "Ny sorabe dia soratra arabo-malagasy, nampiasain'ny ombiasy Antemoro indrindra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Radama I",
+  "source_url": "https://en.wikipedia.org/wiki/Radama_I",
+  "verification_status": "Verified",
+  "tags": [
+   "sorabe",
+   "Antemoro"
+  ]
+ },
+ {
+  "id": "KOL-0010",
+  "category_id": "culture",
+  "subcategory": "fitsarana nentim-paharazana",
+  "question": "Inona no fitsapana tamin'ny poizina nampiasaina taloha handinihana raha meloka ny olona?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fandroana",
+   "Tangena",
+   "Velirano",
+   "Joro"
+  ],
+  "correct_answer": "Tangena",
+  "explanation": "Ny tangena dia nahafaty olona maro, indrindra tamin'ny andron-dRanavalona I.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tangena"
+  ]
+ },
+ {
+  "id": "KOL-0011",
+  "category_id": "culture",
+  "subcategory": "fiaraha-monina",
+  "question": "Inona no anaran'ny fifanarahana sy fitsaran'ny fokonolona mbola ampiasaina any ambanivohitra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tody",
+   "Dina",
+   "Kabary",
+   "Tsiny"
+  ],
+  "correct_answer": "Dina",
+  "explanation": "Ny dina dia tarihin'ny loholona sy ny olona hajaina mba hampilamina ny fiaraha-monina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "dina",
+   "fokonolona"
+  ]
+ },
+ {
+  "id": "KOL-0012",
+  "category_id": "culture",
+  "subcategory": "razana",
+  "question": "Inona no biby atao sorona matetika hanomezam-boninahitra na hampitoniana ny razana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Omby",
+   "Saka",
+   "Voay",
+   "Varika"
+  ],
+  "correct_answer": "Omby",
+  "explanation": "Ny sorona omby no fomba nentim-paharazana fanajana ny razana.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "omby",
+   "razana"
+  ]
+ },
+ {
+  "id": "KOL-0013",
+  "category_id": "culture",
+  "subcategory": "hira gasy",
+  "question": "Iza no mpanjaka voalaza amin'ny lovantsofina ho niavian'ny endrika maoderin'ny hira gasy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Radama II",
+   "Andrianampoinimerina",
+   "Ratsimilaho",
+   "Ralambo"
+  ],
+  "correct_answer": "Andrianampoinimerina",
+  "explanation": "Lovantsofina izany fa tsy voaporofo tanteraka.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "hira gasy",
+   "Andrianampoinimerina"
+  ]
+ },
+ {
+  "id": "KOL-0014",
+  "category_id": "culture",
+  "subcategory": "fombam-pivavahana",
+  "question": "Inona no anaran'ny fombam-piantsoana fanahy izay itondran'ny mozika ny olona ho amin'ny «trance»?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Joro-bary",
+   "Tromba",
+   "Dina",
+   "Famadihana"
+  ],
+  "correct_answer": "Tromba",
+  "explanation": "Atao any amin'ny faritra maro ny tromba.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fombam-pivavahana",
+   "Tromba"
+  ]
+ },
+ {
+  "id": "KOL-0015",
+  "category_id": "culture",
+  "subcategory": "kabary",
+  "question": "Inona no anaran'ny zavakanto fandaharan-teny amin'ny fotoan-dehibe?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Kabary",
+   "Rija",
+   "Sova",
+   "Beko"
+  ],
+  "correct_answer": "Kabary",
+  "explanation": "Mpikabary no manao azy.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "kabary",
+   "Kabary"
+  ]
+ },
+ {
+  "id": "KOL-0016",
+  "category_id": "culture",
+  "subcategory": "fialamboly",
+  "question": "Tamin'ny fotoana iza no nisian'ny fety fandroana ny mpanjaka fahiny?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Santabary",
+   "Famorana",
+   "Fanokafana tanimbary",
+   "Fandroana"
+  ],
+  "correct_answer": "Fandroana",
+  "explanation": "Fety fanao isan-taona tao an-dapa ny Fandroana.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fialamboly",
+   "Fandroana"
+  ]
+ },
+ {
+  "id": "KOL-0017",
+  "category_id": "culture",
+  "subcategory": "famadihana",
+  "question": "Inona matetika no mamelombelona ny fety famadihana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Sarimihetsika",
+   "Fahanginana tanteraka",
+   "Tarika mpihira gasy na mozika",
+   "Fifaninanana baolina"
+  ],
+  "correct_answer": "Tarika mpihira gasy na mozika",
+  "explanation": "Asaina matetika ny mponina manodidina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "famadihana",
+   "Tarika mpihira gasy na mozika"
+  ]
+ },
+ {
+  "id": "KOL-0018",
+  "category_id": "culture",
+  "subcategory": "fady",
+  "question": "Inona no finoan'ny maro fa mety hitranga raha tsy hajaina ny razana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tsy misy na inona na inona",
+   "Haren-karena",
+   "Loza na voina",
+   "Orana ravinala"
+  ],
+  "correct_answer": "Loza na voina",
+  "explanation": "Matetika ampifandraisina amin'ny razana tsy nohajaina ny loza.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fady",
+   "Loza na voina"
+  ]
+ },
+ {
+  "id": "KOL-0019",
+  "category_id": "culture",
+  "subcategory": "finoana",
+  "question": "Fivavahana inona no be mpanaraka indrindra eto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Bodisma",
+   "Kristianisma",
+   "Hindoa",
+   "Silamo"
+  ],
+  "correct_answer": "Kristianisma",
+  "explanation": "Matetika miara-mandeha amin'ny fanajana razana izany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "finoana",
+   "Kristianisma"
+  ]
+ },
+ {
+  "id": "KOL-0020",
+  "category_id": "culture",
+  "subcategory": "fitafiana",
+  "question": "Inona no lamba mena sarobidy nandevenana an'i Radama I?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Lamba mena landy",
+   "Rofia",
+   "Hoditr'omby",
+   "Lamba kotona fotsy"
+  ],
+  "correct_answer": "Lamba mena landy",
+  "explanation": "Landy mena lalina no nampiasaina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fitafiana",
+   "Lamba mena landy"
+  ]
+ },
+ {
+  "id": "KOL-0021",
+  "category_id": "culture",
+  "subcategory": "trano nentim-paharazana",
+  "question": "Inona no anaran'ny trano kely masina eo ambonin'ny fasan'ny mpanjaka Merina?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Trano kotona",
+   "Trano gasy",
+   "Lapa vato",
+   "Trano masina"
+  ],
+  "correct_answer": "Trano masina",
+  "explanation": "Mariky ny maha-mpanjaka izany.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Radama I",
+  "source_url": "https://en.wikipedia.org/wiki/Radama_I",
+  "verification_status": "Verified",
+  "tags": [
+   "trano nentim-paharazana",
+   "Trano masina"
+  ]
+ }
+]

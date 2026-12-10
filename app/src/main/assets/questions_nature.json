@@ -1,0 +1,746 @@
+[
+ {
+  "id": "ZAV-0001",
+  "category_id": "nature",
+  "subcategory": "tontolo iainana",
+  "question": "Eo ho eo amin'ny firy isan-jaton'ny zavamananaina eto Madagasikara no tsy hita raha tsy eto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "65%",
+   "50%",
+   "90%",
+   "25%"
+  ],
+  "correct_answer": "90%",
+  "explanation": "Manodidina ny 90% amin'ny biby sy zavamaniry no tsy hita raha tsy eto.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "endemika"
+  ]
+ },
+ {
+  "id": "ZAV-0002",
+  "category_id": "nature",
+  "subcategory": "baobab",
+  "question": "Amin'ireo karazana baobab sivy eran-tany, firy no tsy hita raha tsy eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Telo",
+   "Enina",
+   "Iray",
+   "Sivy"
+  ],
+  "correct_answer": "Enina",
+  "explanation": "Enina amin'ny karazana sivy no hita eto Madagasikara ihany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "baobab"
+  ]
+ },
+ {
+  "id": "ZAV-0003",
+  "category_id": "nature",
+  "subcategory": "zavamaniry",
+  "question": "Inona no «hazo» manana ravina mivelatra toy ny fikopahana, hita amin'ny fanevan'ny fanjakana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ravinala",
+   "Raofia",
+   "Baobab",
+   "Voanio"
+  ],
+  "correct_answer": "Ravinala",
+  "explanation": "Ny ravinala dia mariky ny nosy ary hita amin'ny kasem-panjakana.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "ravinala",
+   "mariky ny firenena"
+  ]
+ },
+ {
+  "id": "ZAV-0004",
+  "category_id": "nature",
+  "subcategory": "biby",
+  "question": "Inona no biby mampinono mpihaza endrika somary mitovy amin'ny saka, tsy hita raha tsy eto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fosa",
+   "Trandraka",
+   "Lambo",
+   "Sokina"
+  ],
+  "correct_answer": "Fosa",
+  "explanation": "Ny fosa no biby mpihaza malaza indrindra eto Madagasikara.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fosa"
+  ]
+ },
+ {
+  "id": "ZAV-0005",
+  "category_id": "nature",
+  "subcategory": "biby",
+  "question": "Eo ho eo amin'ny ampahany manao ahoana amin'ny karazana tana eran-tany no hita eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Iray ampahefatry",
+   "Iray ampahafolony",
+   "Antsasany",
+   "Roa ampahatelony"
+  ],
+  "correct_answer": "Roa ampahatelony",
+  "explanation": "Roa ampahatelon'ny karazana tana eran-tany no hita eto.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tana"
+  ]
+ },
+ {
+  "id": "ZAV-0006",
+  "category_id": "nature",
+  "subcategory": "biby efa lany tamingana",
+  "question": "Inona no vorona goavana tsy nahay nanidina, efa lany tamingana, teto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Voromahery",
+   "Takatra",
+   "Vorompatra (Aepyornis)",
+   "Akanga"
+  ],
+  "correct_answer": "Vorompatra (Aepyornis)",
+  "explanation": "Ny Aepyornis dia mety ho anisan'ny vorona lehibe indrindra niaina teto an-tany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "vorompatra",
+   "Aepyornis"
+  ]
+ },
+ {
+  "id": "ZAV-0007",
+  "category_id": "nature",
+  "subcategory": "zavamaniry",
+  "question": "Inona no fianakaviana zavamaniry hita ao amin'ny ala tsilo any atsimo andrefana ihany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Orchidaceae",
+   "Didiereaceae",
+   "Arecaceae",
+   "Poaceae"
+  ],
+  "correct_answer": "Didiereaceae",
+  "explanation": "Karazana 11 ao anatin'ny sokajy efatra ny Didiereaceae.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": "Atsimo-Andrefana",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "ala tsilo",
+   "Didiereaceae"
+  ]
+ },
+ {
+  "id": "ZAV-0008",
+  "category_id": "nature",
+  "subcategory": "varika",
+  "question": "Nahoana ny varika no nivelatra ho karazany maro be teto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Satria tsy misy ala eto",
+   "Satria tsy nisy gidro sy mpifaninana hafa toa azy",
+   "Satria mangatsiaka be ny nosy",
+   "Satria nafarana avy any Azia izy ireo"
+  ],
+  "correct_answer": "Satria tsy nisy gidro sy mpifaninana hafa toa azy",
+  "explanation": "Noho ny tsy fisian'ny gidro sy ny mpifaninana hafa dia nifanaraka tamin'ny toeram-ponenana maro ny varika.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "varika"
+  ]
+ },
+ {
+  "id": "ZAV-0009",
+  "category_id": "nature",
+  "subcategory": "valan-javaboary",
+  "question": "Tamin'ny taona inona ny Tsingy de Bemaraha no voasoratra ho vakoka iraisam-pirenena UNESCO?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1990",
+   "1960",
+   "2007",
+   "2001"
+  ],
+  "correct_answer": "1990",
+  "explanation": "Voasoratra tamin'ny 1990 izy, ary nohitarina ho «Ala maina Andrefana» tamin'ny 2023.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": "Melaky",
+  "source_title": "Wikipedia (en): List of World Heritage Sites in Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Bemaraha",
+   "UNESCO"
+  ]
+ },
+ {
+  "id": "ZAV-0010",
+  "category_id": "nature",
+  "subcategory": "valan-javaboary",
+  "question": "Inona no anaran'ny vakoka UNESCO ahitana valan-javaboary enina, anisan'izany i Marojejy, Masoala ary Ranomafana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Havoanan'Ambohimanga",
+   "Ala maina Andrefana",
+   "Ala tsilon'ny Atsimo",
+   "Ala mando Atsinanana"
+  ],
+  "correct_answer": "Ala mando Atsinanana",
+  "explanation": "Voasoratra tamin'ny 2007 ny Ala mando Atsinanana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Atsinanana",
+   "UNESCO"
+  ]
+ },
+ {
+  "id": "ZAV-0011",
+  "category_id": "nature",
+  "subcategory": "valan-javaboary",
+  "question": "Iza amin'ireto valan-javaboary ireto no ao anatin'ny vakoka «Ala mando Atsinanana»?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ankarana",
+   "Tsingy de Bemaraha",
+   "Andohahela",
+   "Isalo"
+  ],
+  "correct_answer": "Andohahela",
+  "explanation": "Andohahela dia iray amin'ireo valan-javaboary enina ao amin'io vakoka io.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Andohahela"
+  ]
+ },
+ {
+  "id": "ZAV-0012",
+  "category_id": "nature",
+  "subcategory": "fiarovana",
+  "question": "Inona no fomba fambolena nentim-paharazana, fandoroana ala hanaovana tanim-boly, izay mandrava ny ala?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fambolen-kazo",
+   "Voly vary an-tsaha tondrahana",
+   "Tavy",
+   "Dinam-pokonolona"
+  ],
+  "correct_answer": "Tavy",
+  "explanation": "Ny tavy no antony lehibe iray mahatonga ny fahapotehan'ny ala.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tavy",
+   "ala"
+  ]
+ },
+ {
+  "id": "ZAV-0013",
+  "category_id": "nature",
+  "subcategory": "varika",
+  "question": "Araka ny tombana tamin'ny Jolay 2012, firy isan-jaton'ny karazana varika no atahorana ho lany tamingana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "10%",
+   "90%",
+   "35%",
+   "60%"
+  ],
+  "correct_answer": "90%",
+  "explanation": "Io no tahan'ny fandrahonana avo indrindra tamin'ny vondrona biby mampinono.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "varika",
+   "fiarovana"
+  ]
+ },
+ {
+  "id": "ZAV-0014",
+  "category_id": "nature",
+  "subcategory": "biby",
+  "question": "Mihoatra ny firy ny karazana vorona voarakitra eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "3 000",
+   "50",
+   "300",
+   "1 000"
+  ],
+  "correct_answer": "300",
+  "explanation": "Mihoatra ny 60% amin'ireo no tsy hita raha tsy eto.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "biby",
+   "300"
+  ]
+ },
+ {
+  "id": "ZAV-0015",
+  "category_id": "nature",
+  "subcategory": "biby",
+  "question": "Firy isan-jato mahery amin'ny karazana biby mandady eto no tsy hita raha tsy eto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "40%",
+   "90%",
+   "20%",
+   "60%"
+  ],
+  "correct_answer": "90%",
+  "explanation": "Mihoatra ny 260 ny karazany.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "biby",
+   "90%"
+  ]
+ },
+ {
+  "id": "ZAV-0016",
+  "category_id": "nature",
+  "subcategory": "biby",
+  "question": "Firy ny karazana sifotry ny tanety fantatra eto, izay tsy hita raha tsy eto avokoa?",
+  "question_type": "multiple_choice",
+  "options": [
+   "5 000",
+   "651",
+   "100",
+   "25"
+  ],
+  "correct_answer": "651",
+  "explanation": "Tsy hita raha tsy eto avokoa ireo.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "biby",
+   "651"
+  ]
+ },
+ {
+  "id": "ZAV-0017",
+  "category_id": "nature",
+  "subcategory": "biby",
+  "question": "Inona no biby nafarana tsy fanahy iniana hita tamin'ny 2014 ka ahiana handrava ny biby eto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Boketra avy any Azia",
+   "Gidro",
+   "Amboadia",
+   "Liona"
+  ],
+  "correct_answer": "Boketra avy any Azia",
+  "explanation": "Mety hampidi-doza ho an'ny biby teratany izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "biby",
+   "Boketra avy any Azia"
+  ]
+ },
+ {
+  "id": "ZAV-0018",
+  "category_id": "nature",
+  "subcategory": "biby efa lany tamingana",
+  "question": "Inona no biby be rano efa lany tamingana nisy karazany maromaro teto taloha?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Elefanta",
+   "Zirafy",
+   "Rinoserosy",
+   "Lalomena"
+  ],
+  "correct_answer": "Lalomena",
+  "explanation": "Lany noho ny fihazana sy ny fahapotehan'ny toeram-ponenana ny lalomena malagasy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "biby efa lany tamingana",
+   "Lalomena"
+  ]
+ },
+ {
+  "id": "ZAV-0019",
+  "category_id": "nature",
+  "subcategory": "varika",
+  "question": "Firy farafahakeliny ny karazana varika efa lany tamingana hatramin'ny nahatongavan'ny olona?",
+  "question_type": "multiple_choice",
+  "options": [
+   "50",
+   "2",
+   "17",
+   "100"
+  ],
+  "correct_answer": "17",
+  "explanation": "Lehibe noho ny varika ankehitriny izy rehetra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "varika",
+   "17"
+  ]
+ },
+ {
+  "id": "ZAV-0020",
+  "category_id": "nature",
+  "subcategory": "zavamaniry",
+  "question": "Eo ho eo amin'ny firy ny karazana orchidée eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "60",
+   "120",
+   "860",
+   "5 000"
+  ],
+  "correct_answer": "860",
+  "explanation": "Ny telo ampahefany dia tsy hita raha tsy eto.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaniry",
+   "860"
+  ]
+ },
+ {
+  "id": "ZAV-0021",
+  "category_id": "nature",
+  "subcategory": "zavamaniry",
+  "question": "Firy eo ho eo ny karazana palmie teraka eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "10",
+   "170",
+   "40",
+   "900"
+  ],
+  "correct_answer": "170",
+  "explanation": "165 amin'ireo no tsy hita raha tsy eto.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaniry",
+   "170"
+  ]
+ },
+ {
+  "id": "ZAV-0022",
+  "category_id": "nature",
+  "subcategory": "zavamaniry",
+  "question": "Zavamaniry maro vatana matevina inona no hita eto ny ankamaroan'ny karazany eran-tany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Pachypodium",
+   "Bambou",
+   "Palmie",
+   "Orchidée"
+  ],
+  "correct_answer": "Pachypodium",
+  "explanation": "Efatra ampahadimin'ny karazany eran-tany no tsy hita raha tsy eto.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaniry",
+   "Pachypodium"
+  ]
+ },
+ {
+  "id": "ZAV-0023",
+  "category_id": "nature",
+  "subcategory": "tontolo iainana",
+  "question": "Amin'ny anarana hafa, ahoana no iantsoan'ny mpahay tontolo iainana sasany an'i Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tany vaovao",
+   "Nosy maitso",
+   "Zaridaina fahafito",
+   "Kaontinanta fahavalo"
+  ],
+  "correct_answer": "Kaontinanta fahavalo",
+  "explanation": "Noho ny zavaboariny miavaka izany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tontolo iainana",
+   "Kaontinanta fahavalo"
+  ]
+ },
+ {
+  "id": "ZAV-0024",
+  "category_id": "nature",
+  "subcategory": "tontolo iainana",
+  "question": "Mihoatra ny firy isan-jato amin'ny alany tany am-boalohany no efa very?",
+  "question_type": "multiple_choice",
+  "options": [
+   "25%",
+   "5%",
+   "45%",
+   "90%"
+  ],
+  "correct_answer": "90%",
+  "explanation": "Ny tavy sy ny saribao dia anisan'ny antony.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tontolo iainana",
+   "90%"
+  ]
+ },
+ {
+  "id": "ZAV-0025",
+  "category_id": "nature",
+  "subcategory": "tontolo iainana",
+  "question": "Inona no solika fandrehitra ampiasaina amin'ny fandrahoan-tsakafo ka miteraka fahapotehan'ny ala?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Entona",
+   "Herinaratra",
+   "Saribao",
+   "Herin'ny masoandro"
+  ],
+  "correct_answer": "Saribao",
+  "explanation": "Mbola miankina be amin'ny saribao ny tokantrano maro.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tontolo iainana",
+   "Saribao"
+  ]
+ },
+ {
+  "id": "ZAV-0026",
+  "category_id": "nature",
+  "subcategory": "fiarovana",
+  "question": "Iza no filoha nanambara ny «Vina Durban» hanitarana ny faritra arovana tamin'ny 2003?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Andry Rajoelina",
+   "Marc Ravalomanana",
+   "Albert Zafy",
+   "Didier Ratsiraka"
+  ],
+  "correct_answer": "Marc Ravalomanana",
+  "explanation": "Ny tanjona dia ny hampitombo avo telo heny ny faritra arovana.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fiarovana",
+   "Marc Ravalomanana"
+  ]
+ },
+ {
+  "id": "ZAV-0027",
+  "category_id": "nature",
+  "subcategory": "fiarovana",
+  "question": "Hazo sarobidy inona no trandrahina tsy ara-dalàna ao Marojejy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Andramena (bois de rose)",
+   "Kininina",
+   "Voanio",
+   "Kesika"
+  ],
+  "correct_answer": "Andramena (bois de rose)",
+  "explanation": "Aondrana any ivelany izy io.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fiarovana",
+   "Andramena (bois de rose)"
+  ]
+ },
+ {
+  "id": "ZAV-0028",
+  "category_id": "nature",
+  "subcategory": "tontolo iainana",
+  "question": "Inona no ala hita amin'ny morontsiraka andrefana, maniry amin'ny rano masira?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Honko",
+   "Savoka",
+   "Ala tapia",
+   "Ala mando"
+  ],
+  "correct_answer": "Honko",
+  "explanation": "Ny honko dia ala amoron-dranomasina.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tontolo iainana",
+   "Honko"
+  ]
+ },
+ {
+  "id": "ZAV-0029",
+  "category_id": "nature",
+  "subcategory": "vakoka",
+  "question": "Inona no taona nanitarana ny vakoka Bemaraha ho «Ala maina Andrefana»?",
+  "question_type": "multiple_choice",
+  "options": [
+   "2010",
+   "1990",
+   "2001",
+   "2023"
+  ],
+  "correct_answer": "2023",
+  "explanation": "Faritra arovana enina no ao anatiny.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "vakoka",
+   "2023"
+  ]
+ },
+ {
+  "id": "ZAV-0030",
+  "category_id": "nature",
+  "subcategory": "vakoka",
+  "question": "Tamin'ny taona inona no voasoratra ho vakoka iraisam-pirenena ny Havoanan'Ambohimanga?",
+  "question_type": "multiple_choice",
+  "options": [
+   "2023",
+   "2007",
+   "2001",
+   "1990"
+  ],
+  "correct_answer": "2001",
+  "explanation": "Vakoka ara-kolontsaina i Ambohimanga.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): List of World Heritage Sites in Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "vakoka",
+   "2001"
+  ]
+ }
+]

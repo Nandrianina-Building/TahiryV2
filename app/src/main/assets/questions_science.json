@@ -1,0 +1,226 @@
+[
+ {
+  "id": "SIA-0001",
+  "category_id": "science",
+  "subcategory": "fahasalamana",
+  "question": "Zavamaniry inona avy eto Madagasikara no niavian'ny fanafody vinblastine sy vincristine, ampiasaina amin'ny homamiadana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Baobab",
+   "Lavanila",
+   "Ravinala",
+   "Catharanthus (pervenche de Madagascar)"
+  ],
+  "correct_answer": "Catharanthus (pervenche de Madagascar)",
+  "explanation": "Avy amin'ny Catharanthus ireo fanafody ireo.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanafody",
+   "Catharanthus"
+  ]
+ },
+ {
+  "id": "SIA-0002",
+  "category_id": "science",
+  "subcategory": "jeolojia",
+  "question": "Inona no anaran'ny kaontinanta goavana fahiny niarahan'i Madagasikara tamin'i Afrika sy India?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Oseania",
+   "Laurasia",
+   "Gondwana",
+   "Eurasia"
+  ],
+  "correct_answer": "Gondwana",
+  "explanation": "Nisaraka tsikelikely tamin'i Gondwana i Madagasikara.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Gondwana"
+  ]
+ },
+ {
+  "id": "SIA-0003",
+  "category_id": "science",
+  "subcategory": "toetrandro",
+  "question": "Amin'ny volana inona hatramin'ny inona ny vanim-potoana mafana sy be orana, ahiana rivodoza?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Aogositra hatramin'ny Oktobra",
+   "Novambra hatramin'ny Aprily",
+   "Mey hatramin'ny Oktobra",
+   "Jona hatramin'ny Septambra"
+  ],
+  "correct_answer": "Novambra hatramin'ny Aprily",
+  "explanation": "Ny Mey ka hatramin'ny Oktobra kosa no vanim-potoana maina sy somary mangatsiatsiaka.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "rivodoza",
+   "toetrandro"
+  ]
+ },
+ {
+  "id": "SIA-0004",
+  "category_id": "science",
+  "subcategory": "jeolojia",
+  "question": "Firy tapitrisa taona lasa teo ho eo no nisarahan'i Madagasikara tamin'ny tany India?",
+  "question_type": "multiple_choice",
+  "options": [
+   "500",
+   "10",
+   "90",
+   "1"
+  ],
+  "correct_answer": "90",
+  "explanation": "Nisaraka tamin'i Afrika aloha izy, vao tamin'i India.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "jeolojia",
+   "90"
+  ]
+ },
+ {
+  "id": "SIA-0005",
+  "category_id": "science",
+  "subcategory": "toetrandro",
+  "question": "Rivodoza inona tamin'ny Marsa 2004 no heverina ho mahery indrindra namely ny nosy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Batsirai",
+   "Gafilo",
+   "Enawo",
+   "Ana"
+  ],
+  "correct_answer": "Gafilo",
+  "explanation": "Olona 363 no namoy ny ainy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "toetrandro",
+   "Gafilo"
+  ]
+ },
+ {
+  "id": "SIA-0006",
+  "category_id": "science",
+  "subcategory": "toetrandro",
+  "question": "Rivodoza inona no namely tamin'ny Febroary 2022 ka namoizana olona 121?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ivan",
+   "Batsirai",
+   "Gafilo",
+   "Geralda"
+  ],
+  "correct_answer": "Batsirai",
+  "explanation": "Herinandro vitsy taorian'i Ana izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "toetrandro",
+   "Batsirai"
+  ]
+ },
+ {
+  "id": "SIA-0007",
+  "category_id": "science",
+  "subcategory": "toekarena",
+  "question": "Vokatra inona no anomezan'i Madagasikara 80% amin'ny karazany voajanahary eran-tany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Lavanila",
+   "Kakao",
+   "Kafe",
+   "Dite"
+  ],
+  "correct_answer": "Lavanila",
+  "explanation": "Mpamatsy lavanila voalohany ny nosy.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "toekarena",
+   "Lavanila"
+  ]
+ },
+ {
+  "id": "SIA-0008",
+  "category_id": "science",
+  "subcategory": "angovo",
+  "question": "Inona no angovo namokarana ny ankamaroan'ny herinaratry ny JIRAMA?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Rivotra",
+   "Saribao",
+   "Nokleary",
+   "Rano (riaka)"
+  ],
+  "correct_answer": "Rano (riaka)",
+  "explanation": "Tobin-drano no loharano lehibe, arahin'ny gazoala.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "angovo",
+   "Rano (riaka)"
+  ]
+ },
+ {
+  "id": "SIA-0009",
+  "category_id": "science",
+  "subcategory": "fahasalamana",
+  "question": "Aretina inona no nahafaty miaramila frantsay maro tamin'ny diany nankany Antananarivo tamin'ny 1895?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Menamena",
+   "Diabeta",
+   "Tazomoka",
+   "Sery"
+  ],
+  "correct_answer": "Tazomoka",
+  "explanation": "Nandringana ny tafika ny tazomoka.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fahasalamana",
+   "Tazomoka"
+  ]
+ }
+]

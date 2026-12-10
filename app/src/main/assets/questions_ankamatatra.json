@@ -1,0 +1,582 @@
+[
+ {
+  "id": "ANK-0001",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Izy mivady no miady ka ny ankizy no voapotsipotsitra. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Lakana sy fivoy",
+   "Tohatra sy rindrina",
+   "Vilany sy sotro",
+   "Laona sy fanoto"
+  ],
+  "correct_answer": "Laona sy fanoto",
+  "explanation": "Mifamely ny laona sy ny fanoto, ka ny zavatra totoina no potika.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Laona sy fanoto"
+  ],
+  "traditional_answer": "Laona sy fanoto",
+  "interpretation": "Mifamely ny laona sy ny fanoto, ka ny zavatra totoina no potika.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0002",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Tsy omby tsy ondry nefa mahalala ny maintso hohanina. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Orana",
+   "Haintany",
+   "Fanala",
+   "Rivotra"
+  ],
+  "correct_answer": "Fanala",
+  "explanation": "Mandoro ny zavamaniry maitso ny fanala, toy ny hoe mihinana azy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Fanala"
+  ],
+  "traditional_answer": "Fanala",
+  "interpretation": "Mandoro ny zavamaniry maitso ny fanala, toy ny hoe mihinana azy.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0003",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Ny ray aman-dreny mitsangana, ny zanaka mitsivalana. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fiarakodia",
+   "Tohatra",
+   "Hazo",
+   "Trano"
+  ],
+  "correct_answer": "Tohatra",
+  "explanation": "Ny hazo roa mitsangana no «ray aman-dreny», ary ny dingana no «zanaka».",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Tohatra"
+  ],
+  "traditional_answer": "Tohatra",
+  "interpretation": "Ny hazo roa mitsangana no «ray aman-dreny», ary ny dingana no «zanaka».",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0004",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Alao ny atiny, alao ny avokavony, dia avelao izy hisosa. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Sobika",
+   "Lakana",
+   "Vilany",
+   "Amponga"
+  ],
+  "correct_answer": "Lakana",
+  "explanation": "Nesorina ny atin'ny hazo mba hahatonga azy ho lakana misosa eo ambony rano.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Lakana"
+  ],
+  "traditional_answer": "Lakana",
+  "interpretation": "Nesorina ny atin'ny hazo mba hahatonga azy ho lakana misosa eo ambony rano.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0005",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Ilay kely monina an-trano vato. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Lela",
+   "Fo",
+   "Nify",
+   "Saina"
+  ],
+  "correct_answer": "Lela",
+  "explanation": "Ao anaty vava voahodidin'ny nify mafy toy ny vato ny lela.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Lela"
+  ],
+  "traditional_answer": "Lela",
+  "interpretation": "Ao anaty vava voahodidin'ny nify mafy toy ny vato ny lela.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0006",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Ny maty no milanja ny velona. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Fasana",
+   "Sahafa",
+   "Lamba",
+   "Farafara"
+  ],
+  "correct_answer": "Farafara",
+  "explanation": "Hazo tsy manan'aina ny farafara nefa mitondra olona velona.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Farafara"
+  ],
+  "traditional_answer": "Farafara",
+  "interpretation": "Hazo tsy manan'aina ny farafara nefa mitondra olona velona.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0007",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Kapaina tsy hita fery. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Aloka",
+   "Rivotra",
+   "Rano",
+   "Vato"
+  ],
+  "correct_answer": "Rano",
+  "explanation": "Tsy mamela ratra ny rano na dia kapaina aza.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Rano"
+  ],
+  "traditional_answer": "Rano",
+  "interpretation": "Tsy mamela ratra ny rano na dia kapaina aza.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0008",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Hano aho, hinanako anao. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Siramamy",
+   "Vary",
+   "Sakay",
+   "Voasary"
+  ],
+  "correct_answer": "Sakay",
+  "explanation": "Rehefa hanina ny sakay dia «manaikitra» ny vava.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Sakay"
+  ],
+  "traditional_answer": "Sakay",
+  "interpretation": "Rehefa hanina ny sakay dia «manaikitra» ny vava.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0009",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Jereo aho, ijereko anao. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Varavarankely",
+   "Fitaratra",
+   "Sary",
+   "Jiro"
+  ],
+  "correct_answer": "Fitaratra",
+  "explanation": "Ny fitaratra dia mampiseho ny olona mijery azy.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Fitaratra"
+  ],
+  "traditional_answer": "Fitaratra",
+  "interpretation": "Ny fitaratra dia mampiseho ny olona mijery azy.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0010",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Bataina tsy zaka, akisaka tsy mety, ilaozana manaraka ho azy. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Aloka",
+   "Vato",
+   "Amboa",
+   "Rahona"
+  ],
+  "correct_answer": "Aloka",
+  "explanation": "Tsy azo bataina ny aloka nefa manaraka ny tompony foana.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "ankamantatra",
+   "Aloka"
+  ],
+  "traditional_answer": "Aloka",
+  "interpretation": "Tsy azo bataina ny aloka nefa manaraka ny tompony foana.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0011",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Loharano an-tendron-kazo. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Voasary",
+   "Ando",
+   "Tantely",
+   "Orana"
+  ],
+  "correct_answer": "Voasary",
+  "explanation": "Feno ranony ny voasary mihantona amin'ny hazo.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Voasary"
+  ],
+  "traditional_answer": "Voasary",
+  "interpretation": "Feno ranony ny voasary mihantona amin'ny hazo.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0012",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Ny zanany manao hoe: «Andeha hanao totohondry», ny reniny manao hoe: «Andeha hanao tsipi-tanana». Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Volotsangana",
+   "Akondro",
+   "Akoho sy zanany",
+   "Ampanga maniry"
+  ],
+  "correct_answer": "Ampanga maniry",
+  "explanation": "Mikombona toy ny totohondry ny tsimoka, mivelatra toy ny tanana ny ravina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Ampanga maniry"
+  ],
+  "traditional_answer": "Ampanga maniry",
+  "interpretation": "Mikombona toy ny totohondry ny tsimoka, mivelatra toy ny tanana ny ravina.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0013",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Raha mihohoka izy, ambony ny lohaliny, raha mitsilany, ambany ny lohaliny. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Foza",
+   "Sokatra",
+   "Valala",
+   "Sahona"
+  ],
+  "correct_answer": "Valala",
+  "explanation": "Miavaka ny lohalin'ny valala.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Valala"
+  ],
+  "traditional_answer": "Valala",
+  "interpretation": "Miavaka ny lohalin'ny valala.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0014",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Faladia ambony ranjo. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Elo",
+   "Ravi-tsaonjo",
+   "Holatra",
+   "Ravina akondro"
+  ],
+  "correct_answer": "Ravi-tsaonjo",
+  "explanation": "Ravina midadasika eo ambony taho ny ravi-tsaonjo.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Ravi-tsaonjo"
+  ],
+  "traditional_answer": "Ravi-tsaonjo",
+  "interpretation": "Ravina midadasika eo ambony taho ny ravi-tsaonjo.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0015",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Antitra vao kotokely. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Sahafa",
+   "Fanoto",
+   "Sotro",
+   "Vilany"
+  ],
+  "correct_answer": "Fanoto",
+  "explanation": "Mihafohy rehefa ela nampiasana ny fanoto.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Overblog tsika: Ankamantatra",
+  "source_url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Fanoto"
+  ],
+  "traditional_answer": "Fanoto",
+  "interpretation": "Mihafohy rehefa ela nampiasana ny fanoto.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0016",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Ilay mahia miankin-drindrina. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Sahafa",
+   "Kifafa",
+   "Tohatra",
+   "Fanoto"
+  ],
+  "correct_answer": "Sahafa",
+  "explanation": "Manify ny sahafa ary apetraka miankina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Sahafa"
+  ],
+  "traditional_answer": "Sahafa",
+  "interpretation": "Manify ny sahafa ary apetraka miankina.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0017",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Tsy atsipy, tsy atoraka, nefa mahatonga lavitra. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Zana-tsipika",
+   "Rivotra",
+   "Feo",
+   "Eritreritra"
+  ],
+  "correct_answer": "Eritreritra",
+  "explanation": "Afaka mandeha lavitra ny eritreritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Eritreritra"
+  ],
+  "traditional_answer": "Eritreritra",
+  "interpretation": "Afaka mandeha lavitra ny eritreritra.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0018",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Elo lehibe tsy mipika. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tendrombohitra",
+   "Tafo",
+   "Lanitra",
+   "Hazo be"
+  ],
+  "correct_answer": "Lanitra",
+  "explanation": "Mandrakotra ny rehetra ny lanitra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Lanitra"
+  ],
+  "traditional_answer": "Lanitra",
+  "interpretation": "Mandrakotra ny rehetra ny lanitra.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0019",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Antsaha tsy misaraka, an-tanety tsy mifanary. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Omby sy mpiandry",
+   "Lanitra sy tany",
+   "Rano sy vary",
+   "Aloka sy olona"
+  ],
+  "correct_answer": "Rano sy vary",
+  "explanation": "Mitombo anaty rano ny vary, ary andrahoina amin'ny rano.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Rano sy vary"
+  ],
+  "traditional_answer": "Rano sy vary",
+  "interpretation": "Mitombo anaty rano ny vary, ary andrahoina amin'ny rano.",
+  "regional_origin": null,
+  "alternative_answers": []
+ },
+ {
+  "id": "ANK-0020",
+  "category_id": "ankamatatra",
+  "subcategory": "nentim-paharazana",
+  "question": "Rehefa mandalo i Koto kely, dia miala satroka Ingahy lehibe. Inona izany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Laona sy fanoto",
+   "Zinga sy sinibe",
+   "Vilany sy sotro",
+   "Varavarana sy hidy"
+  ],
+  "correct_answer": "Zinga sy sinibe",
+  "explanation": "Sokafana ny saron'ny sinibe rehefa manovo ny zinga.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "e-monsite: Ankamantatra",
+  "source_url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "verification_status": "Needs_review",
+  "tags": [
+   "nentim-paharazana",
+   "Zinga sy sinibe"
+  ],
+  "traditional_answer": "Zinga sy sinibe",
+  "interpretation": "Sokafana ny saron'ny sinibe rehefa manovo ny zinga.",
+  "regional_origin": null,
+  "alternative_answers": []
+ }
+]

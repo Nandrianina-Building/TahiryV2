@@ -1,0 +1,146 @@
+[
+ {
+  "source_id": "mada",
+  "title": "Wikipedia (en): Madagascar",
+  "url": "https://en.wikipedia.org/wiki/Madagascar",
+  "type": "encyclopedia",
+  "question_count": 123,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "radama",
+  "title": "Wikipedia (en): Radama I",
+  "url": "https://en.wikipedia.org/wiki/Radama_I",
+  "type": "encyclopedia",
+  "question_count": 6,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "pres",
+  "title": "Wikipedia (en): List of presidents of Madagascar",
+  "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "type": "encyclopedia",
+  "question_count": 10,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "music",
+  "title": "Wikipedia (en): Music of Madagascar",
+  "url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "type": "encyclopedia",
+  "question_count": 38,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "whs",
+  "title": "Wikipedia (en): List of World Heritage Sites in Madagascar",
+  "url": "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Madagascar",
+  "type": "encyclopedia",
+  "question_count": 2,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "ambatosoa",
+  "title": "Wikipedia (mg): Faritra Ambatosoa",
+  "url": "https://mg.wikipedia.org/wiki/Faritra_Ambatosoa",
+  "type": "encyclopedia",
+  "question_count": 1,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "mid",
+  "title": "MID (gov.mg): faritra Ambatosoa",
+  "url": "http://mid.gov.mg/?p=786",
+  "type": "official",
+  "question_count": 1,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "zafi",
+  "title": "UNESCO ICH: Woodcrafting knowledge of the Zafimaniry",
+  "url": "https://ich.unesco.org/en/RL/00080",
+  "type": "unesco",
+  "question_count": 1,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "ich",
+  "title": "UNESCO ICH: Madagascar",
+  "url": "https://ich.unesco.org/en-state/madagascar-MG?lg=en&pg=00436",
+  "type": "unesco",
+  "question_count": 1,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "ohab",
+  "title": "L'Express de Madagascar: Ohabolana",
+  "url": "https://www.lexpress.mg/2026/09/ohabolana.html",
+  "type": "press",
+  "question_count": 17,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "blog",
+  "title": "Overblog tsika: Ankamantatra",
+  "url": "https://nosblog.over-blog.com/article-ankamantatra-88498879.html",
+  "type": "blog",
+  "question_count": 9,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "site",
+  "title": "e-monsite: Ankamantatra",
+  "url": "https://yvesfamile.e-monsite.com/pages/divers/ankamantatra.html",
+  "type": "blog",
+  "question_count": 11,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "barea",
+  "title": "Wikipedia (en): Madagascar national football team",
+  "url": "https://EN.wikipedia.com/wiki/Madagascar_national_football_team",
+  "type": "encyclopedia",
+  "question_count": 3,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "caffinal",
+  "title": "CAF: Morocco's third CHAN title",
+  "url": "https://www.cafonline.com/caf-african-nations-championship/news/lamlaoui-brace-seals-morocco-s-historic-third-totalenergies-chan-triumph/",
+  "type": "official",
+  "question_count": 4,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "cafcoach",
+  "title": "AllAfrica: Coach Rakotondrabe",
+  "url": "https://allafrica.com/stories/202508270536.html",
+  "type": "press",
+  "question_count": 1,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "alim",
+  "title": "Alimentarium: The delights of Madagascan cuisine",
+  "url": "https://www.alimentarium.org/en/story/delights-madagascan-cuisine",
+  "type": "museum",
+  "question_count": 5,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "chef",
+  "title": "Chef's Pencil: Most popular foods in Madagascar",
+  "url": "https://www.chefspencil.com/most-popular-foods-in-madagascar/",
+  "type": "website",
+  "question_count": 1,
+  "accessed": "2026-12-10"
+ },
+ {
+  "source_id": "food",
+  "title": "SecretFlying: Madagascar Food Guide",
+  "url": "https://www.secretflying.com/guides/madagascar/food/",
+  "type": "website",
+  "question_count": 2,
+  "accessed": "2026-12-10"
+ }
+]

@@ -1,0 +1,1219 @@
+[
+ {
+  "id": "TAN-0001",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Iza no nandimby an'Andrianampoinimerina tamin'ny 1810?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Radama I",
+   "Andrianjaka",
+   "Ranavalona I",
+   "Radama II"
+  ],
+  "correct_answer": "Radama I",
+  "explanation": "Radama I, zanak'Andrianampoinimerina, no nandimby azy tamin'ny 1810.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": "Analamanga",
+  "source_title": "Wikipedia (en): Radama I",
+  "source_url": "https://en.wikipedia.org/wiki/Radama_I",
+  "verification_status": "Verified",
+  "tags": [
+   "Radama I",
+   "Merina"
+  ]
+ },
+ {
+  "id": "TAN-0002",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Firy taona i Radama I no nandimby ny rainy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "25 taona",
+   "12 taona",
+   "33 taona",
+   "17 taona"
+  ],
+  "correct_answer": "17 taona",
+  "explanation": "17 taona i Radama I raha niakatra teo amin'ny seza fiandrianana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Radama I",
+  "source_url": "https://en.wikipedia.org/wiki/Radama_I",
+  "verification_status": "Verified",
+  "tags": [
+   "Radama I"
+  ]
+ },
+ {
+  "id": "TAN-0003",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Tamin'ny 1817, firenena eoropeana iza no nanao fifanarahana tamin'i Radama I ary nanaiky azy ho «Mpanjakan'i Madagasikara»?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Holandy",
+   "Portogaly",
+   "Angletera (Grande-Bretagne)",
+   "Frantsa"
+  ],
+  "correct_answer": "Angletera (Grande-Bretagne)",
+  "explanation": "Ny fifanarahana tamin'ny 23 Oktobra 1817 dia nampijanona ny fanondranana andevo ary nanomezan'ny Anglisy fanampiana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Radama I",
+  "source_url": "https://en.wikipedia.org/wiki/Radama_I",
+  "verification_status": "Verified",
+  "tags": [
+   "Radama I",
+   "1817"
+  ]
+ },
+ {
+  "id": "TAN-0004",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Iza no mpanjakavavy nandimby an'i Radama I tamin'ny 1828?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Rasoherina",
+   "Ranavalona I",
+   "Ranavalona II",
+   "Ranavalona III"
+  ],
+  "correct_answer": "Ranavalona I",
+  "explanation": "Ranavalona I, vadin'i Radama I, no nandimby azy ary nanjaka hatramin'ny 1861.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Radama I",
+  "source_url": "https://en.wikipedia.org/wiki/Radama_I",
+  "verification_status": "Verified",
+  "tags": [
+   "Ranavalona I"
+  ]
+ },
+ {
+  "id": "TAN-0005",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Iza no mpanjaka nanorina an'Antananarivo ho renivohitry ny fanjakany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ralambo",
+   "Andrianjaka",
+   "Andriamanelo",
+   "Andriamasinavalona"
+  ],
+  "correct_answer": "Andrianjaka",
+  "explanation": "Andrianjaka no nanorina an'Antananarivo ho renivohitra tokony ho tamin'ny 1610 na 1625.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "Analamanga",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Antananarivo",
+   "Andrianjaka"
+  ]
+ },
+ {
+  "id": "TAN-0006",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Iza no mpanjaka nampiray indray an'Imerina tamin'ny taompolo 1790, taorian'ny ady an-trano naharitra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Andrianampoinimerina",
+   "Radama I",
+   "Ralambo",
+   "Andriamasinavalona"
+  ],
+  "correct_answer": "Andrianampoinimerina",
+  "explanation": "Tamin'ny alalan'ny ady sy ny diplomasia no nampiraisan'Andrianampoinimerina an'Imerina.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": "Analamanga",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Imerina",
+   "firaisana"
+  ]
+ },
+ {
+  "id": "TAN-0007",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Iza no nampiray ny fokon'ny morontsiraka atsinanana ho fikambanana Betsimisaraka tamin'ny taonjato faha-18?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Andriamandisoarivo",
+   "Andriandahifotsy",
+   "Andriamanalina",
+   "Ratsimilaho"
+  ],
+  "correct_answer": "Ratsimilaho",
+  "explanation": "Ratsimilaho no nanorina ny firaisan'ny Betsimisaraka.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "Atsinanana",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Betsimisaraka"
+  ]
+ },
+ {
+  "id": "TAN-0008",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Inona no anaran'ny fanjakana Sakalava naorina teo amin'ny reniranon'i Morondava, izay midika hoe «mena be»?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Isandra",
+   "Ambongo",
+   "Menabe",
+   "Boina"
+  ],
+  "correct_answer": "Menabe",
+  "explanation": "Avy amin'ny lokon'ny tany mena no niavian'ny anarana hoe Menabe.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "Menabe",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Sakalava",
+   "Menabe"
+  ]
+ },
+ {
+  "id": "TAN-0009",
+  "category_id": "histoire",
+  "subcategory": "fanjanahantany",
+  "question": "Tamin'ny taona inona i Frantsa no nanambara ny fanaisorana (annexion) an'i Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1947",
+   "1905",
+   "1896",
+   "1883"
+  ],
+  "correct_answer": "1896",
+  "explanation": "Natao ho tanin'i Frantsa i Madagasikara tamin'ny 1896, ary nofoanana ny fanjakana Merina tamin'ny 1897.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjanahantany"
+  ]
+ },
+ {
+  "id": "TAN-0010",
+  "category_id": "histoire",
+  "subcategory": "tolom-panafahana",
+  "question": "Inona no anarana ahafantarana ny fikomiana nipoaka tamin'ny Desambra 1895, taorian'ny nahazoan'ny Frantsay an'Antananarivo?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Rotaka",
+   "Menalamba",
+   "MDRM",
+   "VVS"
+  ],
+  "correct_answer": "Menalamba",
+  "explanation": "Ny fikomian'ny Menalamba dia tsy voafehy raha tsy tamin'ny faran'ny 1897.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Menalamba"
+  ]
+ },
+ {
+  "id": "TAN-0011",
+  "category_id": "histoire",
+  "subcategory": "tolom-panafahana",
+  "question": "Tamin'ny taona inona no nitrangan'ny tolona lehibe nanoherana ny fanjanahantany izay nofaizina tamin-kerisetra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1947",
+   "1929",
+   "1958",
+   "1972"
+  ],
+  "correct_answer": "1947",
+  "explanation": "Ny tolona tamin'ny 1947 dia anisan'ny dingana lehibe nankany amin'ny fahaleovantena.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "1947"
+  ]
+ },
+ {
+  "id": "TAN-0012",
+  "category_id": "histoire",
+  "subcategory": "fahaleovantena",
+  "question": "Oviana no azon'i Madagasikara indray ny fahaleovantenany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1 Mey 1959",
+   "29 Marsa 1947",
+   "14 Oktobra 1958",
+   "26 Jona 1960"
+  ],
+  "correct_answer": "26 Jona 1960",
+  "explanation": "Ny 26 Jona 1960 no nahazoana ny fahaleovantena feno.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fahaleovantena"
+  ]
+ },
+ {
+  "id": "TAN-0013",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no filoham-pirenena voalohany teto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Didier Ratsiraka",
+   "Gabriel Ramanantsoa",
+   "Albert Zafy",
+   "Philibert Tsiranana"
+  ],
+  "correct_answer": "Philibert Tsiranana",
+  "explanation": "Filoha i Philibert Tsiranana nanomboka ny 1959 ka hatramin'ny 1972.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "filoha",
+   "Tsiranana"
+  ]
+ },
+ {
+  "id": "TAN-0014",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no filoha nitondra ny Repoblika Faharoa manomboka ny 1975?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Richard Ratsimandrava",
+   "Marc Ravalomanana",
+   "Didier Ratsiraka",
+   "Gilles Andriamahazo"
+  ],
+  "correct_answer": "Didier Ratsiraka",
+  "explanation": "Amiraly Didier Ratsiraka no nitondra ny Repoblika Demokratika Malagasy.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Ratsiraka"
+  ]
+ },
+ {
+  "id": "TAN-0015",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Firy andro monja no nitondran'i Richard Ratsimandrava talohan'ny namonoana azy tamin'ny 1975?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1 andro",
+   "6 andro",
+   "60 andro",
+   "100 andro"
+  ],
+  "correct_answer": "6 andro",
+  "explanation": "Notendrena ny 5 Febroary 1975 izy ary maty ny 11 Febroary 1975.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Ratsimandrava"
+  ]
+ },
+ {
+  "id": "TAN-0016",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no filoham-pirenena voafidy ka nanomboka ny asany tamin'ny Marsa 1993?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Albert Zafy",
+   "Norbert Ratsirahonana",
+   "Marc Ravalomanana",
+   "Hery Rajaonarimampianina"
+  ],
+  "correct_answer": "Albert Zafy",
+  "explanation": "Profesora Albert Zafy no filoha nanomboka ny 27 Marsa 1993 ka hatramin'ny 1996.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Zafy"
+  ]
+ },
+ {
+  "id": "TAN-0017",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no nanao fianianana ho Filohan'ny Fanorenana Ifotony ny Repoblika ny 17 Oktobra 2025?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Michael Randrianirina",
+   "Rivo Rakotovao",
+   "Christian Ntsay",
+   "Andry Rajoelina"
+  ],
+  "correct_answer": "Michael Randrianirina",
+  "explanation": "Kolonely Michael Randrianirina no nanao fianianana taorian'ny hetsi-panoherana sy ny fakan'ny miaramila fahefana tamin'ny 2025.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "2025",
+   "filoha"
+  ],
+  "time_sensitive": true,
+  "as_of": "2026-12-10"
+ },
+ {
+  "id": "TAN-0018",
+  "category_id": "histoire",
+  "subcategory": "fiandohana",
+  "question": "Avy amin'ny vahoaka inona ireo mpifindra monina nanorim-ponenana voalohany maharitra teto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Aostronezianina",
+   "Sinoa",
+   "Eoropeanina",
+   "Amerikanina"
+  ],
+  "correct_answer": "Aostronezianina",
+  "explanation": "Tonga tamin'ny lakana avy any amin'ny faritr'i Indonezia ankehitriny ny razambe voalohany.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fiandohana",
+   "Aostronezianina"
+  ]
+ },
+ {
+  "id": "TAN-0019",
+  "category_id": "histoire",
+  "subcategory": "fiandohana",
+  "question": "Avy any amin'ny faritra inona ny vahoaka Bantu tonga teto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Azia Afovoany",
+   "Eoropa Avaratra",
+   "Amerika Atsimo",
+   "Afrika Atsinanana"
+  ],
+  "correct_answer": "Afrika Atsinanana",
+  "explanation": "Niampita ny Lakandranon'i Mozambika izy ireo.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fiandohana",
+   "Afrika Atsinanana"
+  ]
+ },
+ {
+  "id": "TAN-0020",
+  "category_id": "histoire",
+  "subcategory": "fiandohana",
+  "question": "Iza no nitondra ny abidy arabo sy ny finoana silamo voalohany teto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tantsambo holandey",
+   "Miaramila frantsay",
+   "Mpivarotra arabo",
+   "Misionera anglisy"
+  ],
+  "correct_answer": "Mpivarotra arabo",
+  "explanation": "Tonga teto teo anelanelan'ny taonjato faha-7 sy faha-9 ny mpivarotra arabo.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fiandohana",
+   "Mpivarotra arabo"
+  ]
+ },
+ {
+  "id": "TAN-0021",
+  "category_id": "histoire",
+  "subcategory": "fiandohana",
+  "question": "Iza no heverin'ny finoan'ny Malagasy maro ho mponina voalohany teto amin'ny nosy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Zafiraminia",
+   "Vazimba",
+   "Antemoro",
+   "Antalaotra"
+  ],
+  "correct_answer": "Vazimba",
+  "explanation": "Malaza amin'ny lovantsofina ny Vazimba.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fiandohana",
+   "Vazimba"
+  ]
+ },
+ {
+  "id": "TAN-0022",
+  "category_id": "histoire",
+  "subcategory": "fiandohana",
+  "question": "Tokony ho tamin'ny taona inona no tonga teto ny mpitaingin-tsambo portogey?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1650",
+   "1500",
+   "1200",
+   "1800"
+  ],
+  "correct_answer": "1500",
+  "explanation": "Ny Portogey no anisan'ny Eoropeanina voalohany nahatratra ny nosy.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fiandohana",
+   "1500"
+  ]
+ },
+ {
+  "id": "TAN-0023",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Iza no nanorina ny fanjakana Merina?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ralambo",
+   "Ratsimilaho",
+   "Andriandahifotsy",
+   "Radama II"
+  ],
+  "correct_answer": "Ralambo",
+  "explanation": "Araka ny tantara dia Ralambo no nanorina ny fanjakana Merina.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjakana",
+   "Ralambo"
+  ]
+ },
+ {
+  "id": "TAN-0024",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Iza no mpanjaka nanomboka ny ady handresena ny Vazimba?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Andrianampoinimerina",
+   "Andriamasinavalona",
+   "Radama I",
+   "Andriamanelo"
+  ],
+  "correct_answer": "Andriamanelo",
+  "explanation": "Mpanjakan'Alasora i Andriamanelo.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjakana",
+   "Andriamanelo"
+  ]
+ },
+ {
+  "id": "TAN-0025",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Iza no mpanjaka Merina nizara ny fanjakany ho an'ny zanany efatra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ralambo",
+   "Andriamanelo",
+   "Andriamasinavalona",
+   "Andrianjaka"
+  ],
+  "correct_answer": "Andriamasinavalona",
+  "explanation": "Nisy ady an-trano naharitra taorian'io fizarana io.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjakana",
+   "Andriamasinavalona"
+  ]
+ },
+ {
+  "id": "TAN-0026",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Iza no nanorina ny fanjakana Boina?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Andriamanalina",
+   "Ratsimilaho",
+   "Andriamandisoarivo",
+   "Andriamanetriarivo"
+  ],
+  "correct_answer": "Andriamandisoarivo",
+  "explanation": "Nifindra niaranavaratra izy ka nanorina ny fanjakana Boina.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjakana",
+   "Andriamandisoarivo"
+  ]
+ },
+ {
+  "id": "TAN-0027",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Iza no mpanjakavavin'i Boina nanolotra an'i Nosy Be ho an'ny Frantsay?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ranavalona II",
+   "Tsiomeko",
+   "Rasalimo",
+   "Rasoherina"
+  ],
+  "correct_answer": "Tsiomeko",
+  "explanation": "Nangataka fanampiana tamin'i Frantsa izy tamin'ny 1839 mba hiarovana tena.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjakana",
+   "Tsiomeko"
+  ]
+ },
+ {
+  "id": "TAN-0028",
+  "category_id": "histoire",
+  "subcategory": "fanjakana",
+  "question": "Fanjakana inona no naharesy ny fanafihan'ny Sakalava Menabe ka nahazoan'ny vahoakany anarana avy amin'ny mpanjakany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Betsileo",
+   "Antandroy",
+   "Sihanaka",
+   "Bara"
+  ],
+  "correct_answer": "Betsileo",
+  "explanation": "Avy amin'ny anaran'ny mpanjaka Besilau ny anarana Betsileo.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjakana",
+   "Betsileo"
+  ]
+ },
+ {
+  "id": "TAN-0029",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Tamin'ny taona inona no nilaozan'i Radama I ny fiainana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1810",
+   "1861",
+   "1845",
+   "1828"
+  ],
+  "correct_answer": "1828",
+  "explanation": "Maty tamin'ny 27 Jolay 1828 izy, 35 taona.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpanjaka",
+   "1828"
+  ]
+ },
+ {
+  "id": "TAN-0030",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Iza no reniny Radama I?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Rasoherina",
+   "Rasalimo",
+   "Raketaka",
+   "Rambolamasoandro"
+  ],
+  "correct_answer": "Rambolamasoandro",
+  "explanation": "Rambolamasoandro sy Andrianampoinimerina no ray aman-dreniny.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpanjaka",
+   "Rambolamasoandro"
+  ]
+ },
+ {
+  "id": "TAN-0031",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Iza no Anglisy notendrena ho solontena maharitra tao amin'ny lapan'i Radama I tamin'ny 1820?",
+  "question_type": "multiple_choice",
+  "options": [
+   "James Cameron",
+   "David Jones",
+   "James Hastie",
+   "Jean Laborde"
+  ],
+  "correct_answer": "James Hastie",
+  "explanation": "Izy koa no nandrindra ny fifanarahana tamin'ny 1817.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpanjaka",
+   "James Hastie"
+  ]
+ },
+ {
+  "id": "TAN-0032",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Iza no olo-malaza eoropeanina voalaza fa nankafizin'i Radama I?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Christophe Colomb",
+   "Napoléon Bonaparte",
+   "Jules César",
+   "Marco Polo"
+  ],
+  "correct_answer": "Napoléon Bonaparte",
+  "explanation": "Naka tahaka ny paikady eoropeanina izy ho an'ny tafiny.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpanjaka",
+   "Napoléon Bonaparte"
+  ]
+ },
+ {
+  "id": "TAN-0033",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Firy taona teo ho eo no nanjakan'i Ranavalona I?",
+  "question_type": "multiple_choice",
+  "options": [
+   "33 taona",
+   "12 taona",
+   "50 taona",
+   "5 taona"
+  ],
+  "correct_answer": "33 taona",
+  "explanation": "Nanjaka tamin'ny 1828 ka hatramin'ny 1861 izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpanjaka",
+   "33 taona"
+  ]
+ },
+ {
+  "id": "TAN-0034",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Iza no mpanjaka nanao sonia ny «Charte Lambert» fony izy mbola andriandahy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Radama II",
+   "Radama I",
+   "Andrianjaka",
+   "Ralambo"
+  ],
+  "correct_answer": "Radama II",
+  "explanation": "Nifanaiky ara-barotra tamin'i Lambert izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpanjaka",
+   "Radama II"
+  ]
+ },
+ {
+  "id": "TAN-0035",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Iza no mpanjakavavy nandimby an'i Radama II?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ranavalona III",
+   "Ranavalona I",
+   "Tsiomeko",
+   "Rasoherina"
+  ],
+  "correct_answer": "Rasoherina",
+  "explanation": "Nekeny ny fizarana fahefana tamin'ny Praiminisitra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpanjaka",
+   "Rasoherina"
+  ]
+ },
+ {
+  "id": "TAN-0036",
+  "category_id": "histoire",
+  "subcategory": "mpanjaka",
+  "question": "Iza no mpanjakavavy farany tamin'ny fanjakana Merina?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ranavalona II",
+   "Rasoherina",
+   "Ranavalona III",
+   "Ranavalona I"
+  ],
+  "correct_answer": "Ranavalona III",
+  "explanation": "Nalefa sesitany izy taorian'ny fanjanahantany.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpanjaka",
+   "Ranavalona III"
+  ]
+ },
+ {
+  "id": "TAN-0037",
+  "category_id": "histoire",
+  "subcategory": "olo-malaza",
+  "question": "Iza no Praiminisitra nanambady mpanjakavavy telo nifandimby?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Andriamihaja",
+   "Rainilaiarivony",
+   "Rainivoninahitriniony",
+   "Rainijohary"
+  ],
+  "correct_answer": "Rainilaiarivony",
+  "explanation": "Rasoherina, Ranavalona II ary Ranavalona III no vadiny.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "olo-malaza",
+   "Rainilaiarivony"
+  ]
+ },
+ {
+  "id": "TAN-0038",
+  "category_id": "histoire",
+  "subcategory": "olo-malaza",
+  "question": "Iza no Frantsay mpandraharaha nampivoatra indostria ho an'ny fanjakana tamin'ny taonjato faha-19?",
+  "question_type": "multiple_choice",
+  "options": [
+   "James Hastie",
+   "Jean Laborde",
+   "Étienne de Flacourt",
+   "François Vittori"
+  ],
+  "correct_answer": "Jean Laborde",
+  "explanation": "Nanamboatra fitaovam-piadiana sy indostria hafa izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "olo-malaza",
+   "Jean Laborde"
+  ]
+ },
+ {
+  "id": "TAN-0039",
+  "category_id": "histoire",
+  "subcategory": "fanjanahantany",
+  "question": "Tamin'ny taona inona no nanomboka ny ady voalohany teo amin'i Frantsa sy ny fanjakana Merina?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1883",
+   "1905",
+   "1810",
+   "1929"
+  ],
+  "correct_answer": "1883",
+  "explanation": "Nanomboka tamin'ny daroka baomba tao Mahajanga izany.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjanahantany",
+   "1883"
+  ]
+ },
+ {
+  "id": "TAN-0040",
+  "category_id": "histoire",
+  "subcategory": "fanjanahantany",
+  "question": "Tamin'ny taona inona no nofoanana ny fanandevozana tamin'ny fiandohan'ny fanjanahantany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1947",
+   "1817",
+   "1960",
+   "1896"
+  ],
+  "correct_answer": "1896",
+  "explanation": "Olona manodidina ny 500 000 no nafahana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjanahantany",
+   "1896"
+  ]
+ },
+ {
+  "id": "TAN-0041",
+  "category_id": "histoire",
+  "subcategory": "fanjanahantany",
+  "question": "Tamin'ny taona inona no niorina teto ny repoblika mizaka tena tao anatin'ny Vondrona Frantsay?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1945",
+   "1972",
+   "1958",
+   "1960"
+  ],
+  "correct_answer": "1958",
+  "explanation": "Nambara ny 14 Oktobra 1958 ny Repoblika Malagasy.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fanjanahantany",
+   "1958"
+  ]
+ },
+ {
+  "id": "TAN-0042",
+  "category_id": "histoire",
+  "subcategory": "tolom-panafahana",
+  "question": "Antoko na hetsika inona no nampangain'ny mpanjanaka ho nanaitra ny tolona 1947?",
+  "question_type": "multiple_choice",
+  "options": [
+   "TIM",
+   "HVM",
+   "MDRM",
+   "AREMA"
+  ],
+  "correct_answer": "MDRM",
+  "explanation": "Nofaizina mafy ny MDRM.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tolom-panafahana",
+   "MDRM"
+  ]
+ },
+ {
+  "id": "TAN-0043",
+  "category_id": "histoire",
+  "subcategory": "repoblika",
+  "question": "Tamin'ny taona inona no nialan'i Tsiranana teo amin'ny fitondrana, taorian'ny hetsiky ny mpianatra sy tantsaha?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1960",
+   "1972",
+   "1975",
+   "1991"
+  ],
+  "correct_answer": "1972",
+  "explanation": "Ny hetsika tamin'ny 1972 no nampiongana ny Repoblika Voalohany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "repoblika",
+   "1972"
+  ]
+ },
+ {
+  "id": "TAN-0044",
+  "category_id": "histoire",
+  "subcategory": "repoblika",
+  "question": "Iza no nitondra ny firenena avy hatrany taorian'i Tsiranana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Gabriel Ramanantsoa",
+   "Albert Zafy",
+   "Norbert Ratsirahonana",
+   "Marc Ravalomanana"
+  ],
+  "correct_answer": "Gabriel Ramanantsoa",
+  "explanation": "Jeneraly Ramanantsoa no nandray ny fahefana tamin'ny 1972.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "repoblika",
+   "Gabriel Ramanantsoa"
+  ]
+ },
+ {
+  "id": "TAN-0045",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no filoham-pirenena vonjimaika taorian'ny nanesorana an'i Albert Zafy tamin'ny 1996?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Richard Ravalomanana",
+   "Hyppolite Ramaroson",
+   "Rivo Rakotovao",
+   "Norbert Ratsirahonana"
+  ],
+  "correct_answer": "Norbert Ratsirahonana",
+  "explanation": "Nitondra nandritra ny 157 andro izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "filoham-pirenena",
+   "Norbert Ratsirahonana"
+  ]
+ },
+ {
+  "id": "TAN-0046",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no Ben'ny tanànan'Antananarivo lasa filoha taorian'ny krizy 2002?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Albert Zafy",
+   "Didier Ratsiraka",
+   "Christian Ntsay",
+   "Marc Ravalomanana"
+  ],
+  "correct_answer": "Marc Ravalomanana",
+  "explanation": "Filoha hatramin'ny 2009 izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "filoham-pirenena",
+   "Marc Ravalomanana"
+  ]
+ },
+ {
+  "id": "TAN-0047",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no nitarika ny Fahefana Avon'ny Tetezamita (HAT) tamin'ny 2009?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Rivo Rakotovao",
+   "Marc Ravalomanana",
+   "Andry Rajoelina",
+   "Hery Rajaonarimampianina"
+  ],
+  "correct_answer": "Andry Rajoelina",
+  "explanation": "Nitondra ny tetezamita hatramin'ny 2014 izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "filoham-pirenena",
+   "Andry Rajoelina"
+  ]
+ },
+ {
+  "id": "TAN-0048",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no filoha nandray ny asany tamin'ny Janoary 2014?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Andry Rajoelina",
+   "Hery Rajaonarimampianina",
+   "Didier Ratsiraka",
+   "Albert Zafy"
+  ],
+  "correct_answer": "Hery Rajaonarimampianina",
+  "explanation": "Nandresy tamin'ny fifidianana 2013 izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "filoham-pirenena",
+   "Hery Rajaonarimampianina"
+  ]
+ },
+ {
+  "id": "TAN-0049",
+  "category_id": "histoire",
+  "subcategory": "filoham-pirenena",
+  "question": "Iza no filoham-pirenena vonjimaika talohan'ny niverenan'i Rajoelina tamin'ny Janoary 2019?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Rivo Rakotovao",
+   "Christian Ntsay",
+   "Gilles Andriamahazo",
+   "Norbert Ratsirahonana"
+  ],
+  "correct_answer": "Rivo Rakotovao",
+  "explanation": "Nitondra nanomboka ny Septambra 2018 izy.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): List of presidents of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "filoham-pirenena",
+   "Rivo Rakotovao"
+  ]
+ }
+]

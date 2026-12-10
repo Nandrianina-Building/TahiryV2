@@ -1,0 +1,744 @@
+[
+ {
+  "id": "MOZ-0001",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no zavamaneno volotsangana misy tady, heverina ho zavamaneno-pirenena malagasy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Kabosy",
+   "Sodina",
+   "Antsiva",
+   "Valiha"
+  ],
+  "correct_answer": "Valiha",
+  "explanation": "Ny valiha no zavamaneno mampiavaka indrindra an'i Madagasikara.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "valiha"
+  ]
+ },
+ {
+  "id": "MOZ-0002",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no zavamaneno mitovy fianakaviana amin'ny valiha fa miendrika boaty?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Hazolahy",
+   "Lokanga",
+   "Atranatrana",
+   "Marovany"
+  ],
+  "correct_answer": "Marovany",
+  "explanation": "Ny marovany dia karazana valiha miendrika boaty efajoro.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "marovany"
+  ]
+ },
+ {
+  "id": "MOZ-0003",
+  "category_id": "mozika",
+  "subcategory": "mpitendry",
+  "question": "Iza no mpitsoka sodina malaza hita tamin'ny vola taratasy 1000 FMG?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Justin Vali",
+   "D'Gary",
+   "Rakoto Frah",
+   "Régis Gizavo"
+  ],
+  "correct_answer": "Rakoto Frah",
+  "explanation": "Rakoto Frah no tompon-daka tamin'ny sodina; nisaona ny firenena tamin'ny nahafatesany tamin'ny 2001.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "sodina",
+   "Rakoto Frah"
+  ]
+ },
+ {
+  "id": "MOZ-0004",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no anaran'ny akoran-dranomasina tsofina ampiasaina amin'ny fombam-pivavahana nentim-paharazana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Kabosy",
+   "Antsiva",
+   "Kaiamba",
+   "Jejy"
+  ],
+  "correct_answer": "Antsiva",
+  "explanation": "Ny antsiva (na angaroa) dia akora tsofina natokana indrindra ho an'ny fombam-pivavahana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "antsiva"
+  ]
+ },
+ {
+  "id": "MOZ-0005",
+  "category_id": "mozika",
+  "subcategory": "gadona",
+  "question": "Faritra aiza eto Madagasikara no niavian'ny gadona salegy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Avaratra andrefana",
+   "Atsimo andrefana",
+   "Afovoan-tany",
+   "Atsimo atsinanana"
+  ],
+  "correct_answer": "Avaratra andrefana",
+  "explanation": "Avy any avaratra andrefana ny salegy, gadona haingana tsara andihizana.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "salegy"
+  ]
+ },
+ {
+  "id": "MOZ-0006",
+  "category_id": "mozika",
+  "subcategory": "gadona",
+  "question": "Manodidina ny tanàna inona no niavian'ny gadona tsapiky?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Toliara",
+   "Fianarantsoa",
+   "Mahajanga",
+   "Antsiranana"
+  ],
+  "correct_answer": "Toliara",
+  "explanation": "Avy amin'ny mozika nentim-paharazana any atsimo andrefana manodidina an'i Toliara ny tsapiky.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": "Atsimo-Andrefana",
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tsapiky"
+  ]
+ },
+ {
+  "id": "MOZ-0007",
+  "category_id": "mozika",
+  "subcategory": "mpihira",
+  "question": "Iza amin'ireto mpanakanto ireto no anisan'ny lohandohany amin'ny salegy maoderina?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Justin Vali",
+   "Rakoto Frah",
+   "D'Gary",
+   "Jaojoby"
+  ],
+  "correct_answer": "Jaojoby",
+  "explanation": "Eusèbe Jaojoby no anisan'ny mpitondra faneva ny salegy maoderina.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Jaojoby",
+   "salegy"
+  ]
+ },
+ {
+  "id": "MOZ-0008",
+  "category_id": "mozika",
+  "subcategory": "tarika",
+  "question": "Tamin'ny taompolo inona no niroboroboan'ny tarika Mahaleo?",
+  "question_type": "multiple_choice",
+  "options": [
+   "2010",
+   "1990",
+   "1970",
+   "1940"
+  ],
+  "correct_answer": "1970",
+  "explanation": "Tarika lehibe nipoitra tamin'ny taompolo 1970 ny Mahaleo, nampifangaro ny feo malagasy sy ny «soft rock».",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Mahaleo"
+  ]
+ },
+ {
+  "id": "MOZ-0009",
+  "category_id": "mozika",
+  "subcategory": "mpitendry",
+  "question": "Iza no mpitendry akôrdeônina nahazo mari-pankasitrahana iraisam-pirenena maro?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Rakoto Frah",
+   "Régis Gizavo",
+   "Samoëla",
+   "Erick Manana"
+  ],
+  "correct_answer": "Régis Gizavo",
+  "explanation": "Régis Gizavo no nitondra ny fomba «renitra» teo amin'ny sehatra iraisam-pirenena.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "akôrdeônina",
+   "Gizavo"
+  ]
+ },
+ {
+  "id": "MOZ-0010",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no zavamaneno misy tady izay voatavo no mampafeno ny feony?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Kabosy",
+   "Jejy voatavo",
+   "Sodina",
+   "Marovany"
+  ],
+  "correct_answer": "Jejy voatavo",
+  "explanation": "Ny jejy voatavo dia mampiasa voatavo ho fampafenoana feo.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "jejy voatavo"
+  ]
+ },
+ {
+  "id": "MOZ-0011",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no amponga lehibe manana feo lalina indrindra, natokana ho an'ny fotoan-dehibe toy ny famadihana sy ny famorana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Hazolahy",
+   "Langoroana",
+   "Kaiamba",
+   "Atranatrana"
+  ],
+  "correct_answer": "Hazolahy",
+  "explanation": "Ny hazolahy no amponga lalina feo indrindra.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "hazolahy"
+  ]
+ },
+ {
+  "id": "MOZ-0012",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no zavamaneno volotsangana feno voa, ahetsiketsika mandritra ny tromba any amin'ny morontsiraka atsinanana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Valiha",
+   "Lokanga",
+   "Antsiva",
+   "Kaiamba"
+  ],
+  "correct_answer": "Kaiamba",
+  "explanation": "Ny kaiamba dia tena ilaina amin'ny fombam-piantsoana tromba.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "kaiamba",
+   "tromba"
+  ]
+ },
+ {
+  "id": "MOZ-0013",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Tamin'ny inona no nanamboarana ny vatan'ny kabosy voalohany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Akoran-tsokatra",
+   "Volotsangana",
+   "Tandrok'omby",
+   "Voatavo"
+  ],
+  "correct_answer": "Akoran-tsokatra",
+  "explanation": "Hazo nosokirina no nandimby azy taty aoriana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaneno",
+   "Akoran-tsokatra"
+  ]
+ },
+ {
+  "id": "MOZ-0014",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Firy matetika ny tady amin'ny kabosy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "1 ka hatramin'ny 2",
+   "18",
+   "10 ka hatramin'ny 12",
+   "4 ka hatramin'ny 6"
+  ],
+  "correct_answer": "4 ka hatramin'ny 6",
+  "explanation": "Gitara tsotra ny kabosy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaneno",
+   "4 ka hatramin'ny 6"
+  ]
+ },
+ {
+  "id": "MOZ-0015",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no zavamaneno misy tady telo, toy ny lokanga voakofehy, malaza amin'ny Bara sy Antandroy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Valiha",
+   "Marovany",
+   "Antsiva",
+   "Lokanga"
+  ],
+  "correct_answer": "Lokanga",
+  "explanation": "Fivoaran'ny jejy ny lokanga.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaneno",
+   "Lokanga"
+  ]
+ },
+ {
+  "id": "MOZ-0016",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no anarana malagasy ilazana ny akôrdeônina?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Kaiamba",
+   "Anjomara",
+   "Gorodo",
+   "Bingona"
+  ],
+  "correct_answer": "Gorodo",
+  "explanation": "Malaza amin'ny fombam-piantsoana tromba ny gorodo.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaneno",
+   "Gorodo"
+  ]
+ },
+ {
+  "id": "MOZ-0017",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no atao hoe «ampongabe»?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Sodina kely",
+   "Amponga lehibe",
+   "Gitara dimy tady",
+   "Trompetra"
+  ],
+  "correct_answer": "Amponga lehibe",
+  "explanation": "Lehilahy ihany no mitendry azy.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaneno",
+   "Amponga lehibe"
+  ]
+ },
+ {
+  "id": "MOZ-0018",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Zavamaneno inona no kapohin'ny vehivavy roa, misy hazo kely dimy ka hatramin'ny fito?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Atranatrana",
+   "Hazolahy",
+   "Kabosy",
+   "Marovany"
+  ],
+  "correct_answer": "Atranatrana",
+  "explanation": "Ny iray mitana ny gadona, ny iray ny feony.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaneno",
+   "Atranatrana"
+  ]
+ },
+ {
+  "id": "MOZ-0019",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Zavamaneno inona no nampidirin'ny iraka LMS tao an-dapa tamin'ny fiandohan'ny taonjato faha-19?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Piano",
+   "Valiha",
+   "Sodina",
+   "Atranatrana"
+  ],
+  "correct_answer": "Piano",
+  "explanation": "Namorona sanganasa ho an'ny piano ny mpanakanto malagasy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaneno",
+   "Piano"
+  ]
+ },
+ {
+  "id": "MOZ-0020",
+  "category_id": "mozika",
+  "subcategory": "zavamaneno",
+  "question": "Inona no zavamaneno tsofina mampiasa anaran'ny «bugle» amin'ny teny malagasy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Lokanga",
+   "Sodina",
+   "Gorodo",
+   "Bingona"
+  ],
+  "correct_answer": "Bingona",
+  "explanation": "Anisan'ny ampiasain'ny mpihira gasy.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "zavamaneno",
+   "Bingona"
+  ]
+ },
+ {
+  "id": "MOZ-0021",
+  "category_id": "mozika",
+  "subcategory": "gadona",
+  "question": "Inona no gadona maoderina malagasy mifototra amin'ny gitara, naka aingana tamin'ny fomba fitendry piano sy valiha?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Kilalaky",
+   "Salegy",
+   "Ba-gasy",
+   "Tsapiky"
+  ],
+  "correct_answer": "Ba-gasy",
+  "explanation": "Niely tany amin'ny faritra maro avy eo ny gitara gasy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "gadona",
+   "Ba-gasy"
+  ]
+ },
+ {
+  "id": "MOZ-0022",
+  "category_id": "mozika",
+  "subcategory": "gadona",
+  "question": "Inona no anaran'ny ampahany afovoan'ny salegy, izay zavamaneno indrindra no re?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Rija",
+   "Folaka",
+   "Antsa",
+   "Beno"
+  ],
+  "correct_answer": "Folaka",
+  "explanation": "Eo no mirehitra ny dihy sy ny tehaka.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "gadona",
+   "Folaka"
+  ]
+ },
+ {
+  "id": "MOZ-0023",
+  "category_id": "mozika",
+  "subcategory": "gadona",
+  "question": "Fomba mozika nentim-paharazana inona no nohavaozina ho salegy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Afindrafindrao",
+   "Antsa",
+   "Rija",
+   "Kalon'ny Fahiny"
+  ],
+  "correct_answer": "Antsa",
+  "explanation": "Natambatra tamin'ny zavamaneno elektrika ny antsa.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "gadona",
+   "Antsa"
+  ]
+ },
+ {
+  "id": "MOZ-0024",
+  "category_id": "mozika",
+  "subcategory": "mpihira",
+  "question": "Iza no mpitendry gitara Bara fanta-daza izay naka tahaka ny feon'ny lokanga?",
+  "question_type": "multiple_choice",
+  "options": [
+   "D'Gary",
+   "Samoëla",
+   "Jaojoby",
+   "Rakoto Frah"
+  ],
+  "correct_answer": "D'Gary",
+  "explanation": "Ernest Randrianasolo no tena anarany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpihira",
+   "D'Gary"
+  ]
+ },
+ {
+  "id": "MOZ-0025",
+  "category_id": "mozika",
+  "subcategory": "mpitendry",
+  "question": "Iza amin'ireto no mpitendry valiha malaza?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Régis Gizavo",
+   "Jaojoby",
+   "Rakoto Frah",
+   "Justin Vali"
+  ],
+  "correct_answer": "Justin Vali",
+  "explanation": "Mpitendry valiha mahay izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpitendry",
+   "Justin Vali"
+  ]
+ },
+ {
+  "id": "MOZ-0026",
+  "category_id": "mozika",
+  "subcategory": "mpihira",
+  "question": "Iza no mpihira nalaza tamin'ny fitsikerana mivantana ny fiaraha-monina sy ny politika?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Justin Vali",
+   "Naka Rabemananatsoa",
+   "Samoëla",
+   "Rakoto Frah"
+  ],
+  "correct_answer": "Samoëla",
+  "explanation": "Ny tsikera mahitsiny no nampalaza ny tarika.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpihira",
+   "Samoëla"
+  ]
+ },
+ {
+  "id": "MOZ-0027",
+  "category_id": "mozika",
+  "subcategory": "mpamoron-kira",
+  "question": "Iza no mpitendry piano sy mpamoron-kira teraka tamin'ny 1895?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Erick Manana",
+   "D'Gary",
+   "Andrianary Ratianarivo",
+   "Rossy"
+  ],
+  "correct_answer": "Andrianary Ratianarivo",
+  "explanation": "Anisan'ny mozika klasika malagasy ny sanganasany.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpamoron-kira",
+   "Andrianary Ratianarivo"
+  ]
+ },
+ {
+  "id": "MOZ-0028",
+  "category_id": "mozika",
+  "subcategory": "mpitendry",
+  "question": "Iza no nampalaza eran-tany ny gitara akostika gasy, miaraka amin'i D'Gary?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Terakaly",
+   "Erick Manana",
+   "Mily Clément",
+   "Jaojoby"
+  ],
+  "correct_answer": "Erick Manana",
+  "explanation": "Mpanakanto malaza amin'ny gitara gasy izy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mpitendry",
+   "Erick Manana"
+  ]
+ },
+ {
+  "id": "MOZ-0029",
+  "category_id": "mozika",
+  "subcategory": "tarika",
+  "question": "Tarika pop rock inona no anisan'ireto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "AmbondronA",
+   "Hazolahy",
+   "Senge",
+   "Salala"
+  ],
+  "correct_answer": "AmbondronA",
+  "explanation": "Anisan'ny tarika pop rock malaza i AmbondronA.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tarika",
+   "AmbondronA"
+  ]
+ },
+ {
+  "id": "MOZ-0030",
+  "category_id": "mozika",
+  "subcategory": "tantara",
+  "question": "Iza no mpihira nandrafitra feo avy amin'ny hira gasy ho an'ny radio, nalaza tamin'ny andron'i Ratsiraka?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Justin Vali",
+   "D'Gary",
+   "Samoëla",
+   "Rossy"
+  ],
+  "correct_answer": "Rossy",
+  "explanation": "Nanohana ny filoha Ratsiraka ny tarikany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Music of Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Music_of_Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tantara",
+   "Rossy"
+  ]
+ }
+]

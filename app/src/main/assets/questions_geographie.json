@@ -1,0 +1,1073 @@
+[
+ {
+  "id": "JEO-0001",
+  "category_id": "geographie",
+  "subcategory": "faritra",
+  "question": "Firy ny faritra eto Madagasikara taorian'ny nananganana indray ny faritra Ambatosoa tamin'ny 2023?",
+  "question_type": "multiple_choice",
+  "options": [
+   "24",
+   "22",
+   "25",
+   "23"
+  ],
+  "correct_answer": "24",
+  "explanation": "Naorina indray tamin'ny Jona 2023 ny faritra Ambatosoa, ka lasa 24 ny faritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "MID (gov.mg): faritra Ambatosoa",
+  "source_url": "http://mid.gov.mg/?p=786",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Ambatosoa"
+  ]
+ },
+ {
+  "id": "JEO-0002",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Ambatosoa?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Maroantsetra",
+   "Mananara Avaratra",
+   "Sambava",
+   "Fenoarivo Atsinanana"
+  ],
+  "correct_answer": "Maroantsetra",
+  "explanation": "Maroantsetra no renivohi-paritra; distrika roa no mandrafitra ny faritra.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": "Ambatosoa",
+  "source_title": "Wikipedia (mg): Faritra Ambatosoa",
+  "source_url": "https://mg.wikipedia.org/wiki/Faritra_Ambatosoa",
+  "verification_status": "Verified",
+  "tags": [
+   "Ambatosoa"
+  ]
+ },
+ {
+  "id": "JEO-0003",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra DIANA?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Mahajanga",
+   "Sambava",
+   "Antsohihy",
+   "Antsiranana"
+  ],
+  "correct_answer": "Antsiranana",
+  "explanation": "Antsiranana no renivohitry ny faritra DIANA.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": "DIANA",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "DIANA"
+  ]
+ },
+ {
+  "id": "JEO-0004",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra SAVA?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Antsiranana",
+   "Maroantsetra",
+   "Sambava",
+   "Antsohihy"
+  ],
+  "correct_answer": "Sambava",
+  "explanation": "Sambava no renivohitry ny faritra SAVA.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "SAVA",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "SAVA"
+  ]
+ },
+ {
+  "id": "JEO-0005",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Itasy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ambositra",
+   "Miarinarivo",
+   "Tsiroanomandidy",
+   "Antsirabe"
+  ],
+  "correct_answer": "Miarinarivo",
+  "explanation": "Miarinarivo no renivohitry ny faritra Itasy.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "Itasy",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Itasy"
+  ]
+ },
+ {
+  "id": "JEO-0006",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Bongolava?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Miarinarivo",
+   "Tsiroanomandidy",
+   "Maintirano",
+   "Maevatanana"
+  ],
+  "correct_answer": "Tsiroanomandidy",
+  "explanation": "Tsiroanomandidy no renivohitry ny faritra Bongolava.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "Bongolava",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Bongolava"
+  ]
+ },
+ {
+  "id": "JEO-0007",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Melaky?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Maintirano",
+   "Mahajanga",
+   "Morondava",
+   "Maevatanana"
+  ],
+  "correct_answer": "Maintirano",
+  "explanation": "Maintirano no renivohitry ny faritra Melaky.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": "Melaky",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Melaky"
+  ]
+ },
+ {
+  "id": "JEO-0008",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Alaotra-Mangoro?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Moramanga",
+   "Fenoarivo Atsinanana",
+   "Toamasina",
+   "Ambatondrazaka"
+  ],
+  "correct_answer": "Ambatondrazaka",
+  "explanation": "Ambatondrazaka no renivohitry ny faritra Alaotra-Mangoro.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "Alaotra-Mangoro",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Alaotra-Mangoro"
+  ]
+ },
+ {
+  "id": "JEO-0009",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Amoron'i Mania?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Antsirabe",
+   "Ihosy",
+   "Ambositra",
+   "Fianarantsoa"
+  ],
+  "correct_answer": "Ambositra",
+  "explanation": "Ambositra no renivohitry ny faritra Amoron'i Mania.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "Amoron'i Mania",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Amoron'i Mania"
+  ]
+ },
+ {
+  "id": "JEO-0010",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Ihorombe?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ambalavao",
+   "Betroka",
+   "Ihosy",
+   "Ambovombe"
+  ],
+  "correct_answer": "Ihosy",
+  "explanation": "Ihosy no renivohitry ny faritra Ihorombe.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": "Ihorombe",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Ihorombe"
+  ]
+ },
+ {
+  "id": "JEO-0011",
+  "category_id": "geographie",
+  "subcategory": "tendrombohitra",
+  "question": "Inona no tendrombohitra avo indrindra eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tsiafajavona",
+   "Maromokotro",
+   "Marojejy",
+   "Pic Boby"
+  ],
+  "correct_answer": "Maromokotro",
+  "explanation": "Manodidina ny 2 876 metatra ny haavon'i Maromokotro, ao amin'ny tangorom-bohitra Tsaratanana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Maromokotro"
+  ]
+ },
+ {
+  "id": "JEO-0012",
+  "category_id": "geographie",
+  "subcategory": "renirano sy farihy",
+  "question": "Inona no anaran'ny lalan-drano mitambatra amin'ny farihy sy lakandrano manaraka ny morontsiraka atsinanana, mirefy 600 km eo ho eo?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Lakandranon'i Pangalana",
+   "Reniranon'i Betsiboka",
+   "Reniranon'i Mangoky",
+   "Farihy Alaotra"
+  ],
+  "correct_answer": "Lakandranon'i Pangalana",
+  "explanation": "Ny Pangalana dia farihy voajanahary sy lakandrano nampifandraisina.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": "Atsinanana",
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Pangalana"
+  ]
+ },
+ {
+  "id": "JEO-0013",
+  "category_id": "geographie",
+  "subcategory": "jeografia voajanahary",
+  "question": "Inona no lakandranomasina manasaraka an'i Madagasikara sy i Afrika?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Lakandranon'i Pangalana",
+   "Helodranon'i Antongil",
+   "Lakandranon'i Suez",
+   "Lakandranon'i Mozambika"
+  ],
+  "correct_answer": "Lakandranon'i Mozambika",
+  "explanation": "Eo andrefan'i Madagasikara ny Lakandranon'i Mozambika.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "Mozambika"
+  ]
+ },
+ {
+  "id": "JEO-0014",
+  "category_id": "geographie",
+  "subcategory": "jeografia voajanahary",
+  "question": "Laharana fahafiry i Madagasikara amin'ny nosy lehibe indrindra eto an-tany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Faharoa",
+   "Fahafito",
+   "Voalohany",
+   "Fahefatra"
+  ],
+  "correct_answer": "Fahefatra",
+  "explanation": "I Madagasikara no nosy fahefatra lehibe indrindra eran-tany, manodidina ny 592 800 km².",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "nosy",
+   "velarana"
+  ]
+ },
+ {
+  "id": "JEO-0015",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Analamanga?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Antananarivo",
+   "Antsirabe",
+   "Moramanga",
+   "Miarinarivo"
+  ],
+  "correct_answer": "Antananarivo",
+  "explanation": "Antananarivo no renivohitry ny faritra sy ny firenena.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Antananarivo"
+  ]
+ },
+ {
+  "id": "JEO-0016",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Vakinankaratra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Antananarivo",
+   "Miarinarivo",
+   "Ambositra",
+   "Antsirabe"
+  ],
+  "correct_answer": "Antsirabe",
+  "explanation": "Antsirabe no renivohi-paritra.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Antsirabe"
+  ]
+ },
+ {
+  "id": "JEO-0017",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Sofia?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Mahajanga",
+   "Sambava",
+   "Antsohihy",
+   "Maevatanana"
+  ],
+  "correct_answer": "Antsohihy",
+  "explanation": "Antsohihy no renivohi-paritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Antsohihy"
+  ]
+ },
+ {
+  "id": "JEO-0018",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Boeny?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Antsohihy",
+   "Maintirano",
+   "Mahajanga",
+   "Antsiranana"
+  ],
+  "correct_answer": "Mahajanga",
+  "explanation": "Mahajanga no renivohi-paritra.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Mahajanga"
+  ]
+ },
+ {
+  "id": "JEO-0019",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Betsiboka?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Antsohihy",
+   "Maevatanana",
+   "Maintirano",
+   "Tsiroanomandidy"
+  ],
+  "correct_answer": "Maevatanana",
+  "explanation": "Maevatanana no renivohi-paritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Maevatanana"
+  ]
+ },
+ {
+  "id": "JEO-0020",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Atsinanana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Toamasina",
+   "Fenoarivo Atsinanana",
+   "Manakara",
+   "Mananjary"
+  ],
+  "correct_answer": "Toamasina",
+  "explanation": "Toamasina no renivohi-paritra.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Toamasina"
+  ]
+ },
+ {
+  "id": "JEO-0021",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Analanjirofo?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Toamasina",
+   "Sambava",
+   "Ambatondrazaka",
+   "Fenoarivo Atsinanana"
+  ],
+  "correct_answer": "Fenoarivo Atsinanana",
+  "explanation": "Fenoarivo Atsinanana no renivohi-paritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Fenoarivo Atsinanana"
+  ]
+ },
+ {
+  "id": "JEO-0022",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Matsiatra Ambony?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Manakara",
+   "Ambositra",
+   "Ihosy",
+   "Fianarantsoa"
+  ],
+  "correct_answer": "Fianarantsoa",
+  "explanation": "Fianarantsoa no renivohi-paritra.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Fianarantsoa"
+  ]
+ },
+ {
+  "id": "JEO-0023",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Vatovavy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Manakara",
+   "Toamasina",
+   "Mananjary",
+   "Farafangana"
+  ],
+  "correct_answer": "Mananjary",
+  "explanation": "Mananjary no renivohi-paritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Mananjary"
+  ]
+ },
+ {
+  "id": "JEO-0024",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Fitovinany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Farafangana",
+   "Manakara",
+   "Ihosy",
+   "Mananjary"
+  ],
+  "correct_answer": "Manakara",
+  "explanation": "Manakara no renivohi-paritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Manakara"
+  ]
+ },
+ {
+  "id": "JEO-0025",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Atsimo-Atsinanana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Farafangana",
+   "Tôlanaro",
+   "Mananjary",
+   "Manakara"
+  ],
+  "correct_answer": "Farafangana",
+  "explanation": "Farafangana no renivohi-paritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Farafangana"
+  ]
+ },
+ {
+  "id": "JEO-0026",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Menabe?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Morondava",
+   "Ihosy",
+   "Toliara",
+   "Maintirano"
+  ],
+  "correct_answer": "Morondava",
+  "explanation": "Morondava no renivohi-paritra.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Morondava"
+  ]
+ },
+ {
+  "id": "JEO-0027",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Atsimo-Andrefana?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tôlanaro",
+   "Ambovombe",
+   "Morondava",
+   "Toliara"
+  ],
+  "correct_answer": "Toliara",
+  "explanation": "Toliara no renivohi-paritra.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Toliara"
+  ]
+ },
+ {
+  "id": "JEO-0028",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Androy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Ihosy",
+   "Tôlanaro",
+   "Ambovombe",
+   "Toliara"
+  ],
+  "correct_answer": "Ambovombe",
+  "explanation": "Ambovombe no renivohi-paritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Ambovombe"
+  ]
+ },
+ {
+  "id": "JEO-0029",
+  "category_id": "geographie",
+  "subcategory": "renivohi-paritra",
+  "question": "Inona no renivohitry ny faritra Anosy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Farafangana",
+   "Tôlanaro",
+   "Morondava",
+   "Ambovombe"
+  ],
+  "correct_answer": "Tôlanaro",
+  "explanation": "Tôlanaro (Fort-Dauphin) no renivohi-paritra.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "renivohi-paritra",
+   "Tôlanaro"
+  ]
+ },
+ {
+  "id": "JEO-0030",
+  "category_id": "geographie",
+  "subcategory": "faritra",
+  "question": "Faritra inona no midadasika indrindra eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Menabe",
+   "Atsimo-Andrefana",
+   "Sofia",
+   "Analamanga"
+  ],
+  "correct_answer": "Atsimo-Andrefana",
+  "explanation": "Mihoatra ny 66 000 km² ny velarany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Atsimo-Andrefana"
+  ]
+ },
+ {
+  "id": "JEO-0031",
+  "category_id": "geographie",
+  "subcategory": "faritra",
+  "question": "Faritra inona no kely velarana indrindra amin'ireto?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Itasy",
+   "Anosy",
+   "DIANA",
+   "Boeny"
+  ],
+  "correct_answer": "Itasy",
+  "explanation": "Manodidina ny 7 000 km² monja ny faritra Itasy.",
+  "difficulty": "Hard",
+  "points": 30,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Itasy"
+  ]
+ },
+ {
+  "id": "JEO-0032",
+  "category_id": "geographie",
+  "subcategory": "faritra",
+  "question": "Faritra inona no be mponina indrindra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Atsinanana",
+   "Vakinankaratra",
+   "Atsimo-Andrefana",
+   "Analamanga"
+  ],
+  "correct_answer": "Analamanga",
+  "explanation": "Mihoatra ny 3,6 tapitrisa ny mponiny tamin'ny fanisana 2018.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "faritra",
+   "Analamanga"
+  ]
+ },
+ {
+  "id": "JEO-0033",
+  "category_id": "geographie",
+  "subcategory": "tendrombohitra",
+  "question": "Inona no tampon'ny tendrombohitra ao amin'ny tangorom-bohitra Andringitra, faharoa avo indrindra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tsiafajavona",
+   "Marojejy",
+   "Pic Boby",
+   "Maromokotro"
+  ],
+  "correct_answer": "Pic Boby",
+  "explanation": "2 658 metatra eo ho eo ny haavony.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tendrombohitra",
+   "Pic Boby"
+  ]
+ },
+ {
+  "id": "JEO-0034",
+  "category_id": "geographie",
+  "subcategory": "tendrombohitra",
+  "question": "Ao amin'ny tangorom-bohitra inona no misy an'i Tsiafajavona?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Tsaratanana",
+   "Andringitra",
+   "Ankaratra",
+   "Marojejy"
+  ],
+  "correct_answer": "Ankaratra",
+  "explanation": "2 643 metatra eo ho eo ny haavon'i Tsiafajavona.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tendrombohitra",
+   "Ankaratra"
+  ]
+ },
+ {
+  "id": "JEO-0035",
+  "category_id": "geographie",
+  "subcategory": "nosy manodidina",
+  "question": "Inona no firenena nosy manakaiky an'i Madagasikara eo atsinanany?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Malta",
+   "Maorisy",
+   "Japana",
+   "Sri Lanka"
+  ],
+  "correct_answer": "Maorisy",
+  "explanation": "Eo atsinanana i Maorisy sy La Réunion.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "nosy manodidina",
+   "Maorisy"
+  ]
+ },
+ {
+  "id": "JEO-0036",
+  "category_id": "geographie",
+  "subcategory": "jeografia voajanahary",
+  "question": "Aiza no faritra be mponina sy be tanimbary an-tohatra indrindra?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Afovoan-tany (havoana)",
+   "Atsimo andrefana",
+   "Atsimo faratampony",
+   "Morontsiraka andrefana"
+  ],
+  "correct_answer": "Afovoan-tany (havoana)",
+  "explanation": "Be tanimbary ny lohasaha any amin'ny havoana afovoany.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "jeografia voajanahary",
+   "Afovoan-tany (havoana)"
+  ]
+ },
+ {
+  "id": "JEO-0037",
+  "category_id": "geographie",
+  "subcategory": "jeografia voajanahary",
+  "question": "Amin'ny lafiny inona amin'ny nosy no ahitana indrindra ala mando noho ny orana be?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Atsimo faratampony",
+   "Atsimo andrefana",
+   "Andrefana",
+   "Atsinanana"
+  ],
+  "correct_answer": "Atsinanana",
+  "explanation": "Ny rahona avy amin'ny Ranomasimbe Indiana no mandatsaka orana be any atsinanana.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "jeografia voajanahary",
+   "Atsinanana"
+  ]
+ },
+ {
+  "id": "JEO-0038",
+  "category_id": "geographie",
+  "subcategory": "fitaterana",
+  "question": "Aiza no misy ny seranan-tsambo lehibe indrindra eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Toliara",
+   "Antsiranana",
+   "Mahajanga",
+   "Toamasina"
+  ],
+  "correct_answer": "Toamasina",
+  "explanation": "Eo amin'ny morontsiraka atsinanana izy.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fitaterana",
+   "Toamasina"
+  ]
+ },
+ {
+  "id": "JEO-0039",
+  "category_id": "geographie",
+  "subcategory": "fitaterana",
+  "question": "Lalamby inona no mampitohy an'i Fianarantsoa amin'ny morontsiraka?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Mankany Mahajanga",
+   "Mankany Toliara",
+   "Mankany Manakara",
+   "Mankany Morondava"
+  ],
+  "correct_answer": "Mankany Manakara",
+  "explanation": "Ny lalamby FCE dia mampitohy an'i Fianarantsoa sy Manakara.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "fitaterana",
+   "Mankany Manakara"
+  ]
+ },
+ {
+  "id": "JEO-0040",
+  "category_id": "geographie",
+  "subcategory": "toekarena",
+  "question": "Aiza no nahitana safira be tamin'ny faran'ny taompolo 1990?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Moramanga",
+   "Ilakaka",
+   "Maintirano",
+   "Sambava"
+  ],
+  "correct_answer": "Ilakaka",
+  "explanation": "Nampalaza an'i Ilakaka ny safira.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "toekarena",
+   "Ilakaka"
+  ]
+ },
+ {
+  "id": "JEO-0041",
+  "category_id": "geographie",
+  "subcategory": "toekarena",
+  "question": "Akaikin'ny tanàna inona no misy ny harena ankibon'ny tany nikela Ambatovy?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Moramanga",
+   "Antsohihy",
+   "Ihosy",
+   "Morondava"
+  ],
+  "correct_answer": "Moramanga",
+  "explanation": "Any Toamasina no anodinana ny nikela.",
+  "difficulty": "Medium",
+  "points": 20,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "toekarena",
+   "Moramanga"
+  ]
+ },
+ {
+  "id": "JEO-0042",
+  "category_id": "geographie",
+  "subcategory": "tanàna",
+  "question": "Inona no renivohitra sady tanàna lehibe indrindra eto Madagasikara?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Antananarivo",
+   "Mahajanga",
+   "Antsirabe",
+   "Toamasina"
+  ],
+  "correct_answer": "Antananarivo",
+  "explanation": "Eo amin'ny faritra afovoany izy.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "tanàna",
+   "Antananarivo"
+  ]
+ },
+ {
+  "id": "JEO-0043",
+  "category_id": "geographie",
+  "subcategory": "mponina",
+  "question": "Inona avy no fiteny ofisialy roa eto Madagasikara araka ny Lalàm-panorenana 2010?",
+  "question_type": "multiple_choice",
+  "options": [
+   "Malagasy sy anglisy",
+   "Frantsay sy anglisy",
+   "Malagasy sy arabo",
+   "Malagasy sy frantsay"
+  ],
+  "correct_answer": "Malagasy sy frantsay",
+  "explanation": "Nesorina tamin'ny 2010 ny teny anglisy.",
+  "difficulty": "Easy",
+  "points": 10,
+  "region": null,
+  "source_title": "Wikipedia (en): Madagascar",
+  "source_url": "https://en.wikipedia.org/wiki/Madagascar",
+  "verification_status": "Verified",
+  "tags": [
+   "mponina",
+   "Malagasy sy frantsay"
+  ]
+ }
+]
